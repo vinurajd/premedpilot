@@ -7,7 +7,7 @@
     {
       "name": "premedpilot",
       "source": "./",
-      "description": "BS/MD and pre-med pathway copilot for high school students \u2014 initial direction, not a replacement for a school counselor: persona-based matching against bundled program datasets, calibrated five-level classifications, and a collated recommendations CSV."
+      "description": "PremedPilot \u2014 a BS/MD and pre-med pathway advising copilot for adults (parents, guardians, school counselors, applicants 18+; not intended for users under 18). Initial direction, not a replacement for a school counselor: the adult operator supplies a student persona, matched against bundled program datasets, with calibrated five-level classifications and a collated recommendations CSV to review with a counselor."
     }
   ]
 }

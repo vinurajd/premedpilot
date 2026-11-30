@@ -2,9 +2,9 @@
 
 [Download the latest skill zip](https://github.com/vinurajd/premedpilot/releases/latest) · MIT licensed · free
 
-An AI-powered **BS/MD & pre-med pathway advisor** for high school students navigating the path to medical school, packaged as a portable agent skill.
+An AI-powered **BS/MD & pre-med pathway advisor** for adults — parents, guardians, and school counselors — planning a high school student's path to medical school, packaged as a portable agent skill. PremedPilot is not intended for users under 18: the student is the subject of each consultation, and the adult operator supplies the student's category-level profile.
 
-PremedPilot is a copilot for initial direction, not a school counselor or admissions consultant and not a replacement for one. It gives a family a sourced, structured starting list and a realistic read on competitiveness, to be reviewed with a parent or guardian, the student's school counselor, or another qualified advisor before any application decision. No classification is a promise of admission, and each program's own published requirements are the final authority.
+PremedPilot is a copilot for initial direction, not a school counselor or admissions consultant and not a replacement for one. It gives a family a sourced, structured starting list and a realistic read on competitiveness, to be reviewed with the student's school counselor, a parent or guardian, or another qualified advisor before any application decision. No classification is a promise of admission, and each program's own published requirements are the final authority.
 
 A three-role advising system (Compass → Scholar + Pathfinder) builds a student persona, matches it against bundled datasets of BS/MD combined programs and strong undergraduate pre-med pathways, classifies every recommendation on a calibrated five-level scale (Most Likely / High Probability / Somewhat Probable / Low Probability / No Chance At All) with commentary on what would move it up one level, and delivers one collated CSV with a counselor's summary.
 

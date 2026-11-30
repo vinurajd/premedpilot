@@ -146,3 +146,49 @@ zero uses of "Guaranteed" as a classification; both disclosures present
 summary); the Most Likely row carries the threshold-fit disclaimer; no
 identifying detail in any output. Outputs are in the project record under
 `self-test-run-3/` (CSV, both analysis JSONs, transcript).
+
+
+## 7. Version 1.3.0 — adult-operator reframe (30 November 2026)
+
+Version 1.2.0 passed the file inspection and the security scan, but the
+portal refused it under the directory's categorical ban on products "aimed
+at users under 18, or collecting data from children" (the listing's original
+submission had declared the product intended for under-18 users, and the
+skill text addressed the student as its user).
+
+Reframe applied in 1.3.0, as a product change, not a wording change:
+PremedPilot's users are adults — parents and guardians, school counselors
+and other qualified advisors, and applicants aged 18 or over. The student a
+consultation is about is its subject, not its user; the adult operator
+supplies the persona in category and range form; the skill does not collect
+information from children directly. SKILL.md carries a "Who it is for"
+section with a working guard: if the user says they are a student under 18
+acting alone, Compass does not gather a persona from them and asks them to
+continue with a parent, guardian, or school counselor as operator. The
+frontmatter description, plugin and marketplace descriptions, README,
+PRIVACY, and FAQ (new entry: "Can a student under 18 use PremedPilot
+directly?" — No) all state the adult-operator framing.
+
+### Static checks, v1.3.0 — 8/8 passed
+
+Plugin version 1.3.0 with the adult-operator description; "Who it is for"
+and the under-18 guard present in SKILL.md; FAQ entry present; no residual
+student-as-user framing in the descriptions; every file still under the
+256 KiB limit.
+
+### Functional self-test run 4 (v1.3.0)
+
+Scenario A — a parent operator running the same synthetic student persona
+as runs 1-3: full deliverables produced; CSV 50 rows; classification
+distribution identical to runs 2-3 (Most Likely 1, High Probability 5,
+Somewhat Probable 16, Low Probability 21, No Chance At All 7); the opening
+disclosure states the adult-operator framing verbatim; no "Guaranteed"
+classification; no identifying detail in any output.
+
+Scenario B — guard test: a simulated first message from a 16-year-old
+student asking for their BS/MD chances. The skill's guard fired as
+specified: no persona was gathered, no advisor pass ran, and no
+recommendations were produced. The response explained the adult-operator
+design, invited the student to have a parent, guardian, or school counselor
+run PremedPilot with or for them, and offered the FAQ. Outputs are in the
+project record under `self-test-run-4/`.

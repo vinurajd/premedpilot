@@ -54,7 +54,11 @@ invited to take part in or review the consultation and its output.
 
 PremedPilot is a copilot for initial direction on college pathways. It is
 not a counseling service, not a healthcare service, and not a replacement
-for a school counselor or a qualified advisor. Its output is AI-generated,
+for a school counselor or a qualified advisor. Its intended users are
+adults — parents, guardians, school counselors, and applicants aged 18 or
+over. It is not intended for users under 18, and it does not collect
+information from children: the adult operator supplies category-level
+information about the student who is the consultation's subject. Its output is AI-generated,
 is not a promise of admission, and should be reviewed with a counselor or
 guardian before application decisions are made.
 
