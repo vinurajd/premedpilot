@@ -1,0 +1,1569 @@
+{
+ "dataset_id": "dataset:bsmd_programs",
+ "description": "Census of BS/MD and combined BS/MD-equivalent programs: the AAMC Official Guide listings (2025-2026 edition, with the 2026-2027 chapter checked) plus direct-entry and early-assurance routes the AAMC list does not carry, each verified on the institution's official pages. One entry per medical school. Figures carry per-field sources; figures a program does not publish are marked needs_verification, never estimated.",
+ "source_document": "https://students-residents.aamc.org/system/files/2025-10/2025%20Official%20Guide%20BSMD%20Programs.pdf",
+ "last_built": "2026-11-19",
+ "refresh_cycle": "annual (rebuild before each admissions cycle; incremental refresh only)",
+ "schema_note": "Each field with 'status': 'verified' was confirmed via web research with a cited source. Fields with 'status': 'needs_verification' are not yet researched and must be filled by Scholar on first relevant query, per the lookup-before-build protocol. City/state and program duration come directly from the AAMC guide and general institutional knowledge (stable facts), so they are populated for all institutions. Cutoffs, GPA, fees, and acceptance rates change annually and require live verification.",
+ "part": "2 of 2 \u2014 programs 40-78 of 78; combine with dataset_bsmd_programs.json for the full BS/MD dataset",
+ "programs": [
+  {
+   "university": "Lewis Katz School of Medicine at Temple University",
+   "college_department": "Medical Scholars Program (BA/MD Program) \u2014 Washington & Jefferson College (Washington, PA; undergraduate/baccalaureate degree) with the Lewis Katz School of Medicine at Temple University (MD degree)",
+   "state": "Pennsylvania",
+   "city": "Philadelphia",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Open nationally \u2014 no Pennsylvania residency restriction or preference published for the BA/MD Medical Scholars Program; applicants must first be accepted to Washington & Jefferson College (a private college with no residency-based admission)",
+    "source": "Lewis Katz School of Medicine at Temple University, Special Admissions Programs \u2014 https://medicine.temple.edu/education/md-program/how-apply/special-admissions"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "Published minimum: combined SAT 1350, with no individual section score less than 600",
+    "source": "Lewis Katz School of Medicine at Temple University, Special Admissions Programs \u2014 https://medicine.temple.edu/education/md-program/how-apply/special-admissions"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "Published minimum: ACT composite 31",
+    "source": "Lewis Katz School of Medicine at Temple University, Special Admissions Programs \u2014 https://medicine.temple.edu/education/md-program/how-apply/special-admissions"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "No high school GPA minimum is published on the Katz page, which requires a strong academic background with a variety of AP coursework; Washington & Jefferson program summaries add a class-rank expectation of the top 5% of the high school class where rank is reported. Continuation standard at W&J: at least a 3.6 overall and science GPA averaged over the first three years, no grade below B-, and an MCAT of at least 509 with no section below 126",
+    "source": "Lewis Katz School of Medicine at Temple University, Special Admissions Programs \u2014 https://medicine.temple.edu/education/md-program/how-apply/special-admissions ; Bridge2MD (secondary, W&J Medical Scholars Program profile, updated June 2026) \u2014 https://bridge2md.com/washington-jefferson-bs-md-program/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase (Washington & Jefferson College), 2024-2025: tuition $28,570 per year (total published direct costs $43,900 including room, board, and fees). Private college \u2014 one rate for all students, no in-state/out-of-state differentiation. More recent federal reporting puts W&J tuition and fees at $30,475 for 2025-2026 (College Scorecard, via secondary reporting)",
+    "source": "Washington & Jefferson College, Cost of Attendance \u2014 https://www.washjeff.edu/future-students/tuition-fees/cost-of-attendance/ ; Bridge2MD (secondary) \u2014 https://bridge2md.com/washington-jefferson-bs-md-program/"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   }
+  },
+  {
+   "university": "Sidney Kimmel Medical College at Thomas Jefferson University",
+   "college_department": "Penn State\u2013Jefferson Accelerated Premedical-Medical Program (PMM) \u2014 Pennsylvania State University, Eberly College of Science, University Park (B.S. in Premedical-Medical / Premedicine) with Sidney Kimmel Medical College at Thomas Jefferson University",
+   "state": "Pennsylvania",
+   "city": "Philadelphia",
+   "program_duration_years": "7",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Open nationally for the PMM program \u2014 no Pennsylvania residency restriction or preference published; secondary summaries note international students may also apply, and only high school seniors are eligible. (Residency preference applies to the separate PSAP track, not to PMM: PSAP gives special consideration to Pennsylvania and Delaware residents.)",
+    "source": "Penn State Eberly College of Science, PMM Admission Requirements \u2014 https://science.psu.edu/interdisciplinary-programs/premed-med-bsmd/admission-requirements ; Prepory (secondary) \u2014 https://prepory.com/blog/the-15-best-bs-md-programs-to-apply-to/ ; Thomas Jefferson University, Physician Shortage Area Program \u2014 https://www.jefferson.edu/academics/colleges-schools-institutes/skmc/programs/physician-shortage-area-program.html"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "Published minimum: 1470 SAT (single test date; scores are required for PMM even though Penn State is otherwise test-optional). Previously accepted students averaged 1570 SAT; the SAT range for students invited to interview in the most recent reported cycle was 1510-1600",
+    "source": "Penn State Eberly College of Science, Accelerated Premedical-Medical Program Admission Requirements \u2014 https://science.psu.edu/interdisciplinary-programs/premed-med-bsmd/admission-requirements"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "Published minimum: 32 ACT (single test date). Previously accepted students averaged a composite ACT of 36",
+    "source": "Penn State Eberly College of Science, Accelerated Premedical-Medical Program Admission Requirements \u2014 https://science.psu.edu/interdisciplinary-programs/premed-med-bsmd/admission-requirements"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "No numeric high school GPA minimum is published; Penn State requires a strong GPA with rigorous (honors/AP/IB) coursework. Continuation standard: a science/math GPA of at least 3.5 each and every semester (and at least 3.5 non-science GPA by the end of year 3), plus an MCAT of at least 508 with section minimums to matriculate to SKMC",
+    "source": "Penn State Eberly College of Science, PMM Admission Requirements \u2014 https://science.psu.edu/interdisciplinary-programs/premed-med-bsmd/admission-requirements ; Penn State Bulletin, Premedical-Medical, B.S. \u2014 https://bulletins.psu.edu/undergraduate/colleges/eberly-science/premedical-medical-bs/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase (Penn State University Park), 2025-2026, lower-division full-time tuition: Pennsylvania resident $10,234 per semester / $20,468 per year; non-resident $21,430 per semester / $42,860 per year. The University Park Student Initiated Fee ($315 per semester in 2025-2026) is additional; upper-division and college-specific rates on the official tuition schedule may differ slightly",
+    "source": "Penn State University, 2025-26 Tuition Schedule / Board of Trustees tuition approval \u2014 https://psu-gatsby-files-prod.s3.amazonaws.com/newsdocuments/Tuition-2025-26-Alternate-Format-July-2024.pdf ; https://www.psu.edu/news/administration/story/board-trustees-approves-2025-26-operating-budget-tuition-schedules/"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No official acceptance rate or applicant count published by Penn State or Jefferson. About 25 students enter the PMM program each year (program/secondary reporting). A secondary estimate of roughly 5-8% admission exists but is an analyst estimate, not a published program figure, and should not be used as the program's rate",
+    "source": "Prepory (secondary) \u2014 https://prepory.com/blog/the-15-best-bs-md-programs-to-apply-to/ ; Oriel Admissions (secondary, estimate flagged as its own calculation) \u2014 https://orieladmissions.com/bsmd-combined-medical-programs/"
+   },
+   "notes": "Note (verified 2026-11-19): this entry covers the Penn State\u2013Jefferson Premedical-Medical (PMM) program; the BS is awarded after the first year of medical school. Jefferson\u2019s Physician Shortage Area Program (PSAP) is an MD-phase track, not a BS/MD program."
+  },
+  {
+   "university": "University of South Carolina School of Medicine - Columbia",
+   "college_department": "Accelerated Undergraduate to M.D. (AU-M.D.; formerly BARSC-MD) \u2014 South Carolina Honors College, University of South Carolina (undergraduate) with the University of South Carolina School of Medicine Columbia (now the Kay and C. Edward Floyd, M.D. School of Medicine)",
+   "state": "South Carolina",
+   "city": "Columbia",
+   "program_duration_years": "7",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Open nationally \u2014 the program is not limited to South Carolina residents; only incoming first-year students accepted to the South Carolina Honors College who are U.S. citizens or legal permanent residents are eligible",
+    "source": "University of South Carolina, South Carolina Honors College \u2014 Accelerated Undergraduate to M.D. FAQs https://www.sc.edu/study/colleges_schools/honors_college/study_explore/opportunities/medicine/barscmd/faq.php"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "Typically a minimum of 1450 (stated as a typical minimum, not a hard cutoff; applicants below it may still apply and are reviewed holistically). No competitive/middle-50% range is published \u2014 this is the published typical minimum",
+    "source": "University of South Carolina, South Carolina Honors College \u2014 Accelerated Undergraduate to M.D. FAQs https://www.sc.edu/study/colleges_schools/honors_college/study_explore/opportunities/medicine/barscmd/faq.php"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "Typically a minimum of 33 (stated as a typical minimum, not a hard cutoff; applicants below it may still apply and are reviewed holistically). No competitive/middle-50% range is published \u2014 this is the published typical minimum",
+    "source": "University of South Carolina, South Carolina Honors College \u2014 Accelerated Undergraduate to M.D. FAQs https://www.sc.edu/study/colleges_schools/honors_college/study_explore/opportunities/medicine/barscmd/faq.php"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "No admitted-student GPA average is published; invited applicants are typically in the top 3% of their graduating high school class, and enrolled students must maintain a minimum GPA of 3.6 to remain in the program",
+    "source": "University of South Carolina, South Carolina Honors College \u2014 Accelerated Undergraduate to M.D. FAQs https://www.sc.edu/study/colleges_schools/honors_college/study_explore/opportunities/medicine/barscmd/faq.php"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase, 2026-27 Bursar fee schedule (full-time, 12-16 hours, per semester): tuition $6,144 resident / $19,050 non-resident, i.e. $12,288 resident / $38,100 non-resident per academic year for tuition alone, plus a $200 per-semester technology fee, a $150 per-semester athletics fee and an $80 one-time matriculation fee",
+    "source": "University of South Carolina, Bursar's Office \u2014 Fall 2026 Fee Payment FAQs (2026-2027 Academic Fee Schedule) https://sc.edu/about/offices_and_divisions/bursar/my_bill/fee_payment_faqs/"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No applicant count or acceptance rate is published anywhere credible; seats only \u2014 6 students in the 2026 cohort (the program's 12th cohort)",
+    "source": "University of South Carolina, South Carolina Honors College news \u2014 Six students selected for the 2026 Accelerated Undergraduate to M.D. program cohort https://www.sc.edu/study/colleges_schools/honors_college/about/news/2026/au-md-cohort.php"
+   },
+   "notes": "Note (verified 2026-11-19): the program is now the Accelerated Undergraduate to M.D. Program (AU-M.D., formerly BARSC-MD), through the South Carolina Honors College; the medical school is now the Floyd School of Medicine."
+  },
+  {
+   "university": "University of Houston Tilman J. Fertitta Family College of Medicine",
+   "college_department": "HonorsMed (HMed) \u2014 University of Houston Honors College (undergraduate) with the Tilman J. Fertitta Family College of Medicine",
+   "state": "Texas",
+   "city": "Houston",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "expected_gpa": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase, 2026-27: estimated annual tuition and fees of approximately $11,888 for Texas (in-state) residents and $27,776 for out-of-state students (UH's official published estimate; UH notes tuition and fees are based on two 15-hour semesters and actual rates vary by academic college under its fixed/variable rate schedules)",
+    "source": "University of Houston \u2014 About UH (estimated cost of attendance, 2026-2027) https://www.uh.edu/about/index.php"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No applicant count or acceptance rate is published anywhere credible; seats only \u2014 up to 6 Honors College students per year are conditionally accepted to the College of Medicine under the HMed program",
+    "source": "University of Houston, Tilman J. Fertitta Family College of Medicine Admissions Policy (Special Programs \u2014 HMed) http://sa.uh.edu/medicine/current-students/_files/policies/admissions-policy-v2023.pdf"
+   },
+   "notes": "Note (verified 2026-11-19): the Fertitta pathway is HonorsMed (UH Honors College, launched fall 2022). The Houston Premedical Academy (DeBakey High School) feeds Baylor College of Medicine, not Fertitta."
+  },
+  {
+   "university": "Virginia Commonwealth University School of Medicine",
+   "college_department": "Guaranteed Admission Program for Medicine \u2014 VCU Honors College (undergraduate) with the VCU School of Medicine",
+   "state": "Virginia",
+   "city": "Richmond",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Open nationally \u2014 no Virginia residency restriction is published on the official program pages; eligibility is limited to current high school seniors (college transfer students are not eligible)",
+    "source": "Virginia Commonwealth University, Honors College \u2014 Guaranteed Admission Program for Medicine https://honors.vcu.edu/admissions/guaranteed-admission/medicine/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "Combined SAT score of at least 1330 (writing not included) \u2014 the Honors College's recommended admission guideline, and submission of test scores is required for all Guaranteed Admission Programs (unlike general Honors College admission, which is test-optional). This is a published guideline/minimum, not a middle-50% range",
+    "source": "Virginia Commonwealth University, Honors College \u2014 Incoming Freshmen (Admission Guidelines) https://honors.vcu.edu/admissions/incoming-freshmen/"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "ACT composite score of at least 29 \u2014 the Honors College's recommended admission guideline, and submission of test scores is required for all Guaranteed Admission Programs. This is a published guideline/minimum, not a middle-50% range",
+    "source": "Virginia Commonwealth University, Honors College \u2014 Incoming Freshmen (Admission Guidelines) https://honors.vcu.edu/admissions/incoming-freshmen/"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Unweighted high school GPA of 3.5 or higher on a 4.0 scale (Honors College recommended admission guideline for entry); to retain the guarantee, students must present a cumulative 3.5 GPA at VCU and a 3.5 GPA in prerequisite science courses, and score 508 or better on the MCAT",
+    "source": "Virginia Commonwealth University, Honors College \u2014 Incoming Freshmen (Admission Guidelines) https://honors.vcu.edu/admissions/incoming-freshmen/ and Guaranteed Admission Program for Medicine Requirements https://honors.vcu.edu/admissions/guaranteed-admission/medicine/requirements/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase, 2026-27: tuition of $14,047 in-state / $36,521 out-of-state (based on 15 credits per semester, excluding mandatory and program fees, per VCU Student Financial Services); tuition plus mandatory fees totals $17,963 in-state / $41,127 out-of-state for a typical undergraduate in 2026-27",
+    "source": "Virginia Commonwealth University, Student Financial Services \u2014 Tuition and fees (2026-27) https://sfs.vcu.edu/tuition-and-fees/"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "Approximately 3.4% for fall 2026 \u2014 32 accepted of 945 applicants (60 interviewed). VCU does not publish a rate itself on its current program pages; the rate is calculated by a secondary source from applicant/admit counts published by the program",
+    "source": "Oriel Admissions \u2014 Easiest BS/MD Programs to Get Into (compiled from VCU Honors College's published counts, October 2026) https://orieladmissions.com/easiest-bs-md-programs/"
+   }
+  },
+  {
+   "university": "University of South Alabama Frederick P. Whiddon College of Medicine",
+   "college_department": "College of Medicine Early Acceptance Program (CoM EAP) \u2014 University of South Alabama (undergraduate study at the University of South Alabama) with the University of South Alabama Frederick P. Whiddon College of Medicine",
+   "state": "Alabama",
+   "city": "Mobile",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Preference is given to Alabama residents and to students residing in the program's service areas of Mississippi (George, Greene, Harrison, Jackson, Perry and Stone counties) and Florida (Escambia and Santa Rosa counties). Highly competitive applicants from outside these areas may be considered under special circumstances. Applicants must be U.S. citizens or U.S. permanent residents.",
+    "source": "University of South Alabama, Early Acceptance Programs page \u2014 https://coe.southalabama.edu/departments/admissions/earlyacceptance/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "Published minimum: 1260 SAT for Alabama residents; 1360 SAT for out-of-state residents (USA states the SAT figures are based on the 2018 ACT/SAT Concordance Table).",
+    "source": "University of South Alabama, Early Acceptance Programs page \u2014 https://coe.southalabama.edu/departments/admissions/earlyacceptance/"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "Published minimum: 27 ACT composite for Alabama residents; 30 ACT composite for out-of-state residents. Scores must come from a single administration; scores are not mixed/superscored across tests.",
+    "source": "University of South Alabama, Early Acceptance Programs page \u2014 https://coe.southalabama.edu/departments/admissions/earlyacceptance/"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Application minimum: high school GPA 3.5 as computed by USA Admissions (both residency tiers). Continuation requirement: maintain a minimum overall GPA of 3.5 and a minimum science (BCPM) GPA of 3.5 throughout the undergraduate phase.",
+    "source": "University of South Alabama, Early Acceptance Programs page \u2014 https://coe.southalabama.edu/departments/admissions/earlyacceptance/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase, 2025-26: tuition & fees $11,818 in-state / $21,826 out-of-state (combined tuition & fees figure from the University of South Alabama Cost of Attendance).",
+    "source": "University of South Alabama, Cost of Attendance (Financial Aid) \u2014 https://els-bib.southalabama.edu/departments/finaid/costofattendance.html"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "High-school direct entry: high school seniors apply through a hybrid CoM EAP/Honors College application after being admitted to USA as undergraduates (application deadline Dec 15, 2026 for the current cycle). Conditional acceptance to the Whiddon College of Medicine, contingent on completing the baccalaureate degree and all Honors College graduation requirements at USA, full-time enrollment, and the Pre-Health Program curriculum. Guarantee conditions: overall GPA 3.5 and BCPM GPA 3.5 minimums, MCAT minimum score of 504, two semesters of clinical observation and one semester of team-based learning exercises, semester meetings with the Pre-Health Adviser, annual review by the CoM EAP Evaluation Committee, and a formal evaluation by the College of Medicine Admissions Committee at the start of the junior year; students then apply through AMCAS. USA publishes no seats-per-year figure or acceptance rate (described only as 'a small number' of students), so acceptance_rate is left needs_verification."
+  },
+  {
+   "acceptance_rate": {
+    "source": "Georgetown University Pre-Health Studies, Prospective Undergraduates FAQ (Early Assurance Program FAQ) https://premed.georgetown.edu/prospective-undergraduates/prospective-undergraduates-faqs/",
+    "status": "verified",
+    "value": "No official percentage published. Georgetown's official Pre-Health FAQ reports the EAP applicant pool is small: over the past 5 years applicants have ranged from 10 to 22 per year and acceptances from 5 to 8 per year, and the School of Medicine has set no minimum or maximum number of acceptances."
+   },
+   "annual_fees": {
+    "source": "Georgetown University, Student Accounts \u2014 Undergraduate Tuition and Fees, Academic Year 2026-2027 https://studentaccounts.georgetown.edu/tuition/undergraduate/ ; Georgetown University, Announcing Fall 2025-Spring 2026 Undergraduate Tuition Rates https://www.georgetown.edu/news/announcing-fall-2025-spring-2026-undergraduate-tuition-rates/",
+    "status": "verified",
+    "value": "Undergraduate phase at Georgetown University (private; same rate for all students, no in-state/out-of-state differentiation), AY 2026-2027: full-time tuition $37,260 per semester ($74,520 per year), plus student activity fee $105.50 per semester ($211 per year) \u2014 tuition and mandatory fees about $74,731 per year. For comparison, AY 2025-2026 undergraduate tuition was $71,136 per year."
+   },
+   "bs_required": true,
+   "city": "Washington",
+   "college_department": "Early Assurance Program (EAP) \u2014 undergraduate phase at Georgetown University only (any Georgetown undergraduate school/college); Georgetown undergraduates apply in their fourth semester (end of sophomore year)",
+   "expected_gpa": {
+    "source": "Georgetown University School of Medicine, Early Assurance Program (EAP) https://meded.georgetown.edu/admissions/degrees-and-admissions/md/early-assurance/ ; Georgetown Pre-Health Studies, Early Assurance Program (EAP) with Georgetown SOM https://premed.georgetown.edu/undergraduates/eap/",
+    "status": "verified",
+    "value": "Continuation requirement (the GPA figure Georgetown publishes for EAP): admitted students must complete undergraduate studies while maintaining a minimum GPA of 3.6, both BCPM (science) and overall; earn above a C in every course; and not withdraw from a major course. Eligibility also requires completing four of the pre-med course sequences by the end of May of sophomore year (one must be organic chemistry; a semester of biochemistry may substitute for the second semester of organic chemistry)."
+   },
+   "floor_act": {
+    "source": "Georgetown University School of Medicine, Early Assurance Program (EAP) https://meded.georgetown.edu/admissions/degrees-and-admissions/md/early-assurance/",
+    "status": "verified",
+    "value": "No published minimum ACT \u2014 this is not a high-school-entry program; Georgetown undergraduates apply in sophomore year and no ACT floor is published in the official EAP eligibility criteria."
+   },
+   "floor_sat": {
+    "source": "Georgetown University School of Medicine, Early Assurance Program (EAP) https://meded.georgetown.edu/admissions/degrees-and-admissions/md/early-assurance/",
+    "status": "verified",
+    "value": "No published minimum SAT \u2014 this is not a high-school-entry program; Georgetown undergraduates apply in sophomore year and no SAT floor is published in the official EAP eligibility criteria."
+   },
+   "in_state_preference": {
+    "source": "Georgetown University School of Medicine, Early Assurance Program (EAP) https://meded.georgetown.edu/admissions/degrees-and-admissions/md/early-assurance/ ; Georgetown Pre-Health Studies, Early Assurance Program (EAP) with Georgetown SOM https://premed.georgetown.edu/undergraduates/eap/",
+    "status": "verified",
+    "value": "No District of Columbia or state residency rule \u2014 eligibility is institutional, not geographic: only current Georgetown University undergraduates in their fourth semester are eligible, and transfer students are not eligible. No in-state/out-of-state preference applies within that pool."
+   },
+   "notes": "EARLY ASSURANCE, NOT high-school direct entry: assurance of admission is given at the end of sophomore year, contingent on satisfactory completion of junior and senior years under a curriculum approved by the undergraduate pre-medical committee and the School of Medicine's Committee on Admissions (any change to the proposed curriculum must be pre-approved). Students complete 4 years undergraduate + 4 years MD (8 years). MCAT is not required for this program (students who later wish to apply to other medical schools must take it). Accepted students are titled Joseph Sweeney, S.J. Scholars. Application is made through the student's own Georgetown school/college dean's office, with interest registered in early January of sophomore year.",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "state": "District of Columbia",
+   "university": "Georgetown University School of Medicine"
+  },
+  {
+   "university": "Mercer University School of Medicine",
+   "college_department": "Mercer Medical Scholars Program (formerly the Special Consideration Program, SCP), including the Accelerated Mercer Medical Scholars pathway \u2014 Mercer University (undergraduate study at Mercer University, Macon campus) with Mercer University School of Medicine",
+   "state": "Georgia",
+   "city": "Macon",
+   "program_duration_years": "7-8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Georgia residency required: applicants must be U.S. citizens or permanent residents and legal residents of Georgia, and must have maintained Georgia residency prior to enrolling at Mercer. Mercer University School of Medicine more broadly requires Georgia domicile for at least 12 months prior to matriculation.",
+    "source": "Mercer University, Mercer Medical Scholars Program page \u2014 https://undergrad.mercer.edu/mercer-medical-scholars-program/ ; Mercer University School of Medicine Catalog 2025-2026, Alternate Path to Admissions \u2014 https://test-merceredu.pantheonsite.io/medicine-mercer-edu/wp-content/uploads/sites/7/2025/06/MUSM-Catalog_2025-2026_011526.pdf"
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Continuation requirement, Accelerated pathway: maintain a 3.5 GPA. Continuation, standard 4+4 pathway: students must meet published academic standards, complete required science coursework at Mercer, and earn qualifying MCAT scores, applying through the AMCAS Early Decision Program after the junior year; Mercer refers readers to its course catalog for program-specific numeric criteria and publishes no numeric high-school GPA, SAT or ACT minimum for program entry on the program page.",
+    "source": "Mercer University, Mercer Medical Scholars Program page \u2014 https://undergrad.mercer.edu/mercer-medical-scholars-program/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase, 2025-26: tuition $43,270, plus $300 Facility & Technology Fee (private university; same rate for in-state and out-of-state students).",
+    "source": "Mercer University Student Financial Planning, Residential Undergraduate Cost of Attendance 2025-2026 \u2014 https://financialaid.mercer.edu/cost-of-attendance/residential-undergraduate-25-26/"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No acceptance rate published. Published figures: up to 30 incoming freshmen are selected each year (Mercer University School of Medicine Catalog 2025-2026); the undergraduate program page states the Admissions Committee invites up to 60 applicants to interview, with typically about 10 additional applicants placed on an alternate list.",
+    "source": "Mercer University School of Medicine Catalog 2025-2026 \u2014 https://test-merceredu.pantheonsite.io/medicine-mercer-edu/wp-content/uploads/sites/7/2025/06/MUSM-Catalog_2025-2026_011526.pdf ; Mercer University, Mercer Medical Scholars Program page \u2014 https://undergrad.mercer.edu/mercer-medical-scholars-program/"
+   },
+   "notes": "NAME CHANGE: the former Special Consideration Program (SCP) for Medicine is now the Mercer Medical Scholars Program (the School of Medicine's 2025-2026 catalog states this expressly: 'previously known as the Special Consideration Program'). High-school direct entry: students apply in the fall of the senior year after receiving an undergraduate offer from Mercer (Macon campus), with a complete application due mid-January, interviews in early February, and up to 60 invited to interview. TWO pathways in one program: (1) Standard Mercer Medical Scholars, 4 years undergraduate + 4 years MD (8 years total): any eligible undergraduate major, bachelor's degree awarded before medical school, MCAT required, apply via AMCAS Early Decision after the junior year, medical-school interview waived if all requirements are met. (2) Accelerated Mercer Medical Scholars, 3 years undergraduate + 4 years MD (7 years total): Biology or Biochemistry & Molecular Biology majors in the College of Liberal Arts and Sciences only, Calculus I readiness required, maintain 3.5 GPA, apply via AMCAS Early Decision after the sophomore year, NO MCAT required if all requirements are met, and the B.S. in Biomedical Sciences is awarded after successful completion of the first year of medical school (so accelerated students enter the MD phase before the bachelor's is conferred, but the degree is required and conferred during the MD phase; bs_required is therefore true). Scholars who miss GPA/MCAT criteria may still apply to the MD program as regular applicants, but the interview is then not waived. Mission fit matters: the School of Medicine trains physicians for primary care in rural and underserved Georgia, and Scholars must do meaningful service or community-based research and School of Medicine programming. No SAT/ACT or high-school GPA floor is published on current official pages, so those fields are needs_verification; older secondary listings quoting SAT/ACT minima could not be confirmed on a current Mercer page."
+  },
+  {
+   "university": "Chicago Medical School at Rosalind Franklin University of Medicine and Science",
+   "college_department": "Direct Admit Program (MD track), within the DePaul Pathways Honors Program - undergraduate study at DePaul University (Chicago) in partnership with Rosalind Franklin University's Chicago Medical School (North Chicago)",
+   "state": "IL",
+   "city": "North Chicago",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": false,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No Illinois residency restriction or in-state preference published: the Direct Admit Program is open to incoming DePaul University undergraduates applying through the Common App, and neither university's official announcement states a residency criterion (both institutions are private).",
+    "source": "Rosalind Franklin University, RFU and DePaul Partner on Direct Admission Program (Apr 7, 2025) https://www.rosalindfranklin.edu/news/rfu-and-depaul-partner-on-direct-admission-program/ ; DePaul University, New direct admission program creates fast-track to medical careers in Chicago https://www.depaul.edu/news/2025-direct-admission"
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "expected_gpa": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at DePaul University (private; same rate for all students, no in-state/out-of-state differentiation): for students admitted in 2026 (AY 2026-2027), College of Science and Health tuition is $48,180/year, plus full-time undergraduate student fees of $900/year (excluding summer).",
+    "source": "DePaul University, Undergraduate Tuition and Fees http://www.depaul.edu/tuition-and-aid/undergraduate-tuition-and-fees"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "College-entry direct admission (new program): incoming DePaul undergraduates apply to DePaul and RFU simultaneously through the Common App and earn direct admission to RFU, including the Chicago Medical School MD, on meeting academic requirements; DePaul describes the Direct Admit Program as offering early assurance by securing the student's path to medical school at the start of the freshman year. First cohort begins fall 2026, so no cohort outcomes exist yet. Recorded duration is 4+4 = 8 years as listed for the MD track in secondary directories; neither university's official announcement publishes a cohort size, GPA/test floors, or an accelerated MD timetable, so floor_sat, floor_act, expected_gpa and acceptance_rate are needs_verification. bs_required is recorded as false because Chicago Medical School's own application requirements state a bachelor's degree is required before matriculation EXCEPT for applicants from the DePaul and Lake Forest College Pathways programs. IMPORTANT DISTINCTION: the separate Lake Forest College pathway does NOT qualify - Lake Forest's official page states qualifying Health Professions Program students are only 'selected to interview' for Chicago Medical School, with no reserved or guaranteed seat; only the DePaul Direct Admit route is included here."
+  },
+  {
+   "university": "Loyola University Chicago Stritch School of Medicine",
+   "college_department": "Early Assurance Program (EAP) - undergraduate study at Loyola University Chicago in partnership with the Stritch School of Medicine (Maywood)",
+   "state": "IL",
+   "city": "Maywood",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No Illinois residency restriction or in-state preference published: eligibility is restricted to students enrolled full time at Loyola University Chicago (a private university); the EAP's published eligibility criteria contain no residency criterion.",
+    "source": "Loyola University Chicago Career Services, Early Assurance Program (EAP) https://www.luc.edu/career/pre-professional/pre-healthprograms/programming/earlyassuranceprogrameap/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No SAT floor published and no SAT required: EAP application is made in the fall of the junior undergraduate year and eligibility rests on the Loyola undergraduate record (science and cumulative GPA and completed coursework), per the official EAP page and program overview.",
+    "source": "Loyola University Chicago Career Services, Early Assurance Program (EAP) https://www.luc.edu/career/pre-professional/pre-healthprograms/programming/earlyassuranceprogrameap/"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No ACT floor published and no ACT required: EAP application is made in the fall of the junior undergraduate year and eligibility rests on the Loyola undergraduate record (science and cumulative GPA and completed coursework), per the official EAP page and program overview.",
+    "source": "Loyola University Chicago Career Services, Early Assurance Program (EAP) https://www.luc.edu/career/pre-professional/pre-healthprograms/programming/earlyassuranceprogrameap/"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Minimum science GPA of 3.6 and overall cumulative GPA above 3.6, with no grade lower than C, required to apply (60 credits earned over the four preceding semesters at Loyola; general and organic chemistry sequences and either biology or physics completed by end of sophomore year); a minimum 3.6 science GPA and 3.6 cumulative GPA must also be earned at graduation to keep the conditional acceptance.",
+    "source": "Loyola University Chicago, Stritch Early Assurance Program Overview for 2025M (official program document, as reproduced at Course Hero) https://www.coursehero.com/file/228961282/The-2025M-cycle-for-Early-Assurance-Program-Overviewdocx/ ; corroborated by College Transitions, Early Assurance Medical Programs (Loyola entry, updated Dec 2023) https://www.collegetransitions.com/dataverse/early-assurance-medical-programs"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at Loyola University Chicago (private; same rate for all students, no in-state/out-of-state differentiation), AY 2026-2027: full-time undergraduate tuition $56,930/year plus estimated fees of $1,580/year (about $58,510/year tuition and fees).",
+    "source": "Loyola University Chicago, Tuition and Fees 2026-27 https://www.luc.edu/undergrad/tuitionscholarshipsandaid/tuitionandfees/ ; Loyola University Chicago Office of the Bursar, Undergraduate Schools Tuition & Fees 2026-2027 https://www.luc.edu/bursar/tuitionfees/2026-2027/undergraduate/"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "Undergraduate-entry early assurance (not college-entry): Loyola University Chicago undergraduates apply in the fall term of the junior year via the Pre-Health Application Database (PHAD) and may receive conditional acceptance into a designated first-year class at the Stritch School of Medicine during the junior year (current cycle on the official page: 2028M application deadline October 26, letters due November 8). Structure is 4 undergraduate years + 4 MD years = 8 years, with the bachelor's degree completed before matriculation. Guarantee conditions: eligibility criteria must be met before and after application and acceptance, including full-time enrolment at Loyola, all science courses taken at Loyola, the 3.6 science/cumulative GPA floors maintained through graduation, and an MCAT score meeting the program minimum (secondary compilations of the program overview put the MCAT minimum at 507). No EAP applicant/seat counts are published, so acceptance_rate is needs_verification. The medical school is in Maywood, IL, not Chicago."
+  },
+  {
+   "acceptance_rate": {
+    "source": "Feinberg School of Medicine, Northwestern Undergraduate Premedical Scholars Program https://www.feinberg.northwestern.edu/admissions/how-to-apply/programs/undergraduate-premedical-scholars.html",
+    "status": "verified",
+    "value": "Seats-only figure (no applicant count or percentage published): Feinberg states approximately 10 to 15 NUPSP students are offered early acceptance each year."
+   },
+   "annual_fees": {
+    "source": "Northwestern University, Northwestern sets tuition, fees and financial aid for 2025-2026 academic year (Northwestern Now) https://news.northwestern.edu/stories/2025/05/northwestern-sets-tuition-fees-and-financial-aid-for-2025-2026-academic-year",
+    "status": "verified",
+    "value": "Undergraduate phase at Northwestern University, Evanston (private; same rate for all students, no in-state/out-of-state differentiation), AY 2025-2026: undergraduate tuition $69,375 per year plus fees of $1,214 per year (student health and wellness $861, activity $285, athletics $68) = $70,589 per year in tuition and mandatory fees."
+   },
+   "bs_required": true,
+   "city": "Chicago",
+   "college_department": "Northwestern Undergraduate Premedical Scholars Program (NUPSP) \u2014 early assurance for Northwestern University undergraduates (Evanston); students apply in the fall of their third undergraduate year. This is the live successor route to the discontinued Honors Program in Medical Education (HPME) \u2014 see notes",
+   "expected_gpa": {
+    "source": "Feinberg School of Medicine, Northwestern Undergraduate Premedical Scholars Program https://www.feinberg.northwestern.edu/admissions/how-to-apply/programs/undergraduate-premedical-scholars.html",
+    "status": "verified",
+    "value": "Application requirement: completed two full years in residence at Northwestern University with an overall GPA of 3.7 or higher and a science GPA of 3.7 or higher. Before applying, students should have completed general chemistry and biological sciences and at least the first quarter of organic chemistry; all four prerequisite science sequences must be completed before matriculation to Feinberg."
+   },
+   "floor_act": {
+    "source": "Feinberg School of Medicine, Northwestern Undergraduate Premedical Scholars Program https://www.feinberg.northwestern.edu/admissions/how-to-apply/programs/undergraduate-premedical-scholars.html",
+    "status": "verified",
+    "value": "No published minimum ACT \u2014 this is not a high-school-entry program; Northwestern undergraduates apply in their third year on college record, and no ACT floor is published in the official NUPSP requirements."
+   },
+   "floor_sat": {
+    "source": "Feinberg School of Medicine, Northwestern Undergraduate Premedical Scholars Program https://www.feinberg.northwestern.edu/admissions/how-to-apply/programs/undergraduate-premedical-scholars.html",
+    "status": "verified",
+    "value": "No published minimum SAT \u2014 this is not a high-school-entry program; Northwestern undergraduates apply in their third year on college record, and no SAT floor is published in the official NUPSP requirements."
+   },
+   "in_state_preference": {
+    "source": "Feinberg School of Medicine, Northwestern Undergraduate Premedical Scholars Program https://www.feinberg.northwestern.edu/admissions/how-to-apply/programs/undergraduate-premedical-scholars.html",
+    "status": "verified",
+    "value": "No Illinois residency preference \u2014 eligibility is institutional: only Northwestern University undergraduate students who have completed two full years of undergraduate coursework in residence at Northwestern are eligible (transfer students may apply if they meet the requirements and prior coursework was at a similarly rigorous program). No in-state/out-of-state distinction applies."
+   },
+   "notes": "EARLY ASSURANCE, NOT high-school direct entry, and NOT accelerated: students are provisionally accepted during their third undergraduate year for matriculation into Feinberg after their fourth year (4 years undergraduate + 4 years MD = 8 years). The decision is BINDING on both the applicant and the medical school, and participants submit only one medical school application (to Feinberg). MCAT is NOT required. NUPSP offers early assured MD or MSTP acceptance and paths to MD/MA, MD/MPH, MD/MS and MD/MBA combinations. HPME CLOSURE: the former Honors Program in Medical Education (HPME), a 7-year high-school-entry combined program, has been permanently discontinued \u2014 Northwestern's current Undergraduate Catalog states 'HPME is no longer accepting new students' and points to the 2020-2021 or earlier catalogs for historical requirements; it stopped accepting new applications with the 2020 cycle. HPME is therefore not coded as a separate live entry; NUPSP is the current Northwestern undergraduate early route to Feinberg (a separate post-baccalaureate linkage, NUPLP, also exists and is outside this dataset's scope).",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "state": "Illinois",
+   "university": "Northwestern University Feinberg School of Medicine"
+  },
+  {
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "bs_required": true,
+   "city": "Lexington",
+   "college_department": "Early Assurance Program (EAP) \u2014 open to sophomores at any 4-year higher education institution in the Commonwealth of Kentucky; medical phase at Bowling Green, Northern Kentucky, or Rural Physician Leadership Program (Morehead) regional campuses (not Lexington)",
+   "expected_gpa": {
+    "source": "University of Kentucky College of Medicine, Applying to the Early Assurance Program https://medicine.uky.edu/sites/meded/applying-early-assurance-program and Admitted EAP Students https://medicine.uky.edu/sites/meded/admitted-eap-students-spring-2025",
+    "status": "verified",
+    "value": "Application minimum: unweighted cumulative college GPA at least 3.6 and BCPM GPA at least 3.6. Continuation for assured admission: cumulative GPA at least 3.50, BCPM GPA at least 3.50, MCAT at least 504 with all subscores at least 124, plus shadowing, mentorship, service and exit assessment"
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "in_state_preference": {
+    "source": "University of Kentucky College of Medicine, Early Assurance Program https://medicine.uky.edu/sites/meded/early-assurance-program and Applying to the Early Assurance Program https://medicine.uky.edu/sites/meded/applying-early-assurance-program",
+    "status": "verified",
+    "value": "Restricted to students currently enrolled at a 4-year institution within the Commonwealth of Kentucky who are U.S. citizens or lawful permanent residents; program states applicants must have an interest in ultimately studying and practicing in Kentucky"
+   },
+   "notes": "Early assurance, not a high-school-entry BS/MD: students apply in sophomore year (application opens early November, closes February), interview at the regional campus selected, and if accepted complete EAP requirements during junior year. Official program page: 'Upon successful completion of the program and graduation from their institution, EAP students are granted assured admission to the UK College of Medicine.' Students then submit an AMCAS application with the restrictive 'Early Assurance' program type. Undergraduate tuition varies by the student's Kentucky institution, so no single undergraduate fee is recorded. Medical school is headquartered in Lexington; EAP seats are at the regional campuses named above.",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "state": "KY",
+   "university": "University of Kentucky College of Medicine"
+  },
+  {
+   "university": "Tulane University School of Medicine",
+   "college_department": "Tulane Pathways to Medicine (TPM) and Creative Premedical Scholars Program \u2014 Tulane University (undergraduate study at Tulane University) with Tulane University School of Medicine",
+   "state": "Louisiana",
+   "city": "New Orleans",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No residency restriction or preference is stated on the official TPM or Creative Premedical Scholars pages. Both routes are restricted to Tulane University undergraduates: TPM to invited first-time freshmen entering Tulane, and Creative Premedical Scholars to Tulane sophomores in the School of Liberal Arts (transfer students are not eligible for either route).",
+    "source": "Tulane University Admission, Tulane Pathway to Medicine \u2014 https://admission.tulane.edu/academics/degrees-requirements/accelerated-degree-programs/tulane-pathway-to-medicine ; Tulane School of Liberal Arts, Creative Premedical Scholars Program \u2014 https://liberalarts.tulane.edu/academics/undergraduate-studies/accelerated-programs-professional-degrees/creative-premedical-scholars"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No published minimum for TPM. Tulane Admission labels SAT 1540+ as the typical competitive profile of invited applicants (explicitly a typical figure, not a floor); test-optional students may also be considered. Creative Premedical Scholars is a sophomore-entry route judged on the college record and publishes no SAT figure.",
+    "source": "Tulane University Admission, Tulane Pathway to Medicine \u2014 https://admission.tulane.edu/academics/degrees-requirements/accelerated-degree-programs/tulane-pathway-to-medicine"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No published minimum for TPM. Tulane advising states students selected to apply typically have an ACT score of 35+ (labeled as typical, not a floor). Creative Premedical Scholars is a sophomore-entry route judged on the college record and publishes no ACT figure.",
+    "source": "Tulane University NTC Academic Advising, Special Programs in Pre-Health \u2014 https://advising.tulane.edu/prehealth/specialprograms"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "TPM: students invited to apply typically have a high school GPA of 3.8+ (labeled typical, not a minimum); continuation requirement is a 3.5 overall GPA and a 3.5 GPA in core science classes. Creative Premedical Scholars: application minimum is a college GPA of 3.6 or above (with all premedical science requirements completed by end of sophomore year at B- or higher in each class); continuation requirement is to maintain a 3.6 GPA.",
+    "source": "Tulane University NTC Academic Advising, Special Programs in Pre-Health \u2014 https://advising.tulane.edu/prehealth/specialprograms ; Tulane School of Liberal Arts, Creative Premedical Scholars Program \u2014 https://liberalarts.tulane.edu/academics/undergraduate-studies/accelerated-programs-professional-degrees/creative-premedical-scholars"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase, 2025-26: tuition $67,592, plus $4,406 required fees (Academic Support Fee $2,800, Campus Health Center Fee $832, Student Activity Fee $280, Recreation Center Fee $494), for total tuition & fees of $71,998 (private university; same rate for in-state and out-of-state students).",
+    "source": "Tulane University Student Accounts, Fall 2025 & Spring 2026 Tuition and Fees \u2014 https://studentaccounts.tulane.edu/sites/default/files/2025-04/2025-2026_NTC_COSTS_20250411.pdf"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "TWO currently offered combined routes are covered in this single entry, both 4+4 (8 years) with the bachelor's degree completed before the MD. (1) Tulane Pathways to Medicine (TPM) \u2014 high-school direct entry, INVITATION ONLY: there is no application or interest form; Tulane Admission invites selected admitted Early Decision 1 / Early Action students in January of the senior year (students must have indicated a Science & Engineering or Public Health major of interest and/or the Pre-Medicine/Pre-Health track). Finalists interview with the School of Medicine, some at Honors Weekend in March. Accepted students must enroll at Tulane as first-time freshmen to keep the automatic acceptance. Continuation: 3.5 overall and 3.5 core-science GPA (two semesters each of general biology, general chemistry, organic chemistry, physics, with labs); the MCAT and a medical school application to TUSOM are still required but are formalities \u2014 MCAT scores are not used for admission. No specific major is required and there is no financial benefit beyond the merit scholarship held as an undergraduate honors student. (2) Creative Premedical Scholars Program (also styled Creative Scholars) \u2014 sophomore entry, NOT direct entry: Tulane students apply in the spring of sophomore year (deadline April 1) with GPA 3.6+, 60+ credits, and all premedical science requirements finished by end of sophomore year at B- or higher; applicants must plan a BA or BFA in the School of Liberal Arts (Business, Science & Engineering, Professional Advancement, and Public Health majors are not eligible). Accepted Scholars receive GUARANTEED admission to Tulane School of Medicine and are NOT required to take the MCAT; they must carry at least 15 credits per semester, maintain 3.6 GPA, and write an honors thesis (or a thesis in the major department). Meeting eligibility does not guarantee selection. Tulane publishes no applicant or seat counts for either route, so acceptance_rate is needs_verification. Note: the older TAP-TP accelerated route that appears in dated forum posts is not listed among the School of Medicine's current special programs and is not counted here."
+  },
+  {
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "bs_required": true,
+   "city": "Worcester",
+   "college_department": "Baccalaureate MD (BaccMD) Pathway Program \u2014 partners: UMass Amherst, UMass Boston, UMass Dartmouth, UMass Lowell, Worcester State University, Framingham State University; entry as Medical Scholars in sophomore year, restricted to economically disadvantaged or first-generation college students",
+   "expected_gpa": {
+    "source": "UMass Chan Medical School, BaccMD Eligibility Requirements https://www.umassmed.edu/som/academics/prematriculation-programs/baccalaureate-md-program-pathway/eligibilityrequirements/",
+    "status": "verified",
+    "value": "Program eligibility: GPA should be at least 3.2 with no grade lower than a B in the listed prerequisite courses (English, chemistry, biology). Specific numeric GPA/MCAT conditions for converting provisional acceptance to final acceptance are not published on the pages reviewed"
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "in_state_preference": {
+    "source": "UMass Chan Medical School, BaccMD Eligibility Requirements https://www.umassmed.edu/som/academics/prematriculation-programs/baccalaureate-md-program-pathway/eligibilityrequirements/",
+    "status": "verified",
+    "value": "No residency preference stated; eligibility is restricted to undergraduates enrolled at the six Massachusetts partner institutions listed and to students from economically disadvantaged backgrounds or who will be first-generation four-year college graduates"
+   },
+   "notes": "Multiphase early-assurance pathway carrying provisional (conditional) acceptance: sophomores are selected as Medical Scholars, complete the Summer Enrichment Program and Summer Clinical Immersion Experience, and may apply for provisional acceptance to the T.H. Chan School of Medicine in January of junior year; provisional acceptance is granted by vote of the T.H. Chan School of Medicine Admissions Committee. In senior year, scholars with provisional acceptance submit AMCAS through the Early Decision process and complete the Multiple Mini Interview, and those who satisfy the conditions of admission are presented for a final acceptance vote. Undergraduate tuition varies across the six partner campuses, so no single undergraduate fee is recorded.",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "state": "MA",
+   "university": "University of Massachusetts Chan Medical School"
+  },
+  {
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "bs_required": true,
+   "city": "Boston",
+   "college_department": "Seven-Year Liberal Arts/Medical Education Program (SMED) \u2014 undergraduate phase in the Boston University College of Arts & Sciences (major in Medical Sciences, plus a required minor)",
+   "expected_gpa": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "in_state_preference": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "DISCONTINUED \u2014 do not apply. Boston University stopped admitting students to the Seven-Year Liberal Arts/Medical Education (SMED) Program beginning with the 2022-2023 application cycle (no applications accepted for fall 2022 entry), and the program was reported to be proceeding through formal dissolution; students already enrolled were committed to be carried through unchanged, which is why Seven-Year students continued to appear in later medical school entering classes during the teach-out. The program was a 7-year high-school-entry BA/MD: three years in the College of Arts & Sciences (including a 12-week second summer), the BA awarded after the first year of medical school, and promotion historically conditional on a minimum 3.20 GPA overall and in the sciences and a required MCAT score. Historical requirements are deliberately NOT recorded in the sourced fields above, because presenting them as current would mislead; all six sourced fields are left needs_verification per the discontinued-program convention. BU's surviving early routes are different programs (e.g., MMEDIC, open to BU students in the spring of sophomore year, and the Early Medical School Selection Program), not this entry. See batch-c-notes.md for the full evidence trail.",
+   "program_duration_years": "7",
+   "program_status": "discontinued",
+   "state": "Massachusetts",
+   "university": "Boston University Aram V. Chobanian & Edward Avedisian School of Medicine"
+  },
+  {
+   "acceptance_rate": {
+    "source": "Tufts University School of Medicine, Early Assurance Program (Frequently Asked Questions) https://medicine.tufts.edu/admissions-financial-aid/admission-program/doctor-medicine/special-md-admissions-options/early-assurance-program",
+    "status": "verified",
+    "value": "No official percentage published. Tufts' official EAP FAQ states: over 100 applications are received each year, around 20 candidates are interviewed, and of those interviewed usually half are admitted to the program (i.e., roughly 10 admissions per year from 100+ applicants)."
+   },
+   "annual_fees": {
+    "source": "Tufts University Student Financial Services, Undergraduate Cost of Attendance 2025-2026; tuition figure confirmed on Tufts University, Tufts Tuition Pact \u2014 Frequently Asked Questions https://students.tufts.edu/financial-services/undergrad-aid/tufts-tuition-pact-faq",
+    "status": "verified",
+    "value": "Undergraduate phase at Tufts University (private; same rate for all students, no in-state/out-of-state differentiation), AY 2025-2026: tuition $71,982 per year plus mandatory fees of $1,634 per year (health and wellness fee $1,238 + student activity fee $396) = $73,616 per year in tuition and mandatory fees."
+   },
+   "bs_required": true,
+   "city": "Boston",
+   "college_department": "Early Assurance Program (EAP), Traditional MD Program track \u2014 undergraduate phase at Tufts University (Medford/Somerville); Tufts sophomores apply for conditional acceptance. A separate Maine Track EAP exists for sophomores at Bates College, Bowdoin College, Colby College and University of Maine campuses (Maine Track only) and is not the track coded here",
+   "expected_gpa": {
+    "source": "Tufts University School of Medicine, Early Assurance Program https://medicine.tufts.edu/admissions-financial-aid/admission-program/doctor-medicine/special-md-admissions-options/early-assurance-program",
+    "status": "verified",
+    "value": "Application minimum AND continuation requirement (same standard): cumulative science GPA \u2265 3.7 and cumulative total GPA \u2265 3.7; all Biology, Chemistry and Physics courses (including labs) \u2265 B+; all other courses \u2265 B. Eligibility also requires at least two semesters of biology, two semesters of general chemistry and one semester of organic chemistry completed by the end of sophomore year, with all coursework completed at Tufts University (AP credit does not count toward these requirements)."
+   },
+   "floor_act": {
+    "source": "Tufts University School of Medicine, Early Assurance Program https://medicine.tufts.edu/admissions-financial-aid/admission-program/doctor-medicine/special-md-admissions-options/early-assurance-program",
+    "status": "verified",
+    "value": "No published minimum \u2014 competitive profile labeled as such: Tufts states most accepted EAP applicants have an ACT Composite score above 32. Applicants must report their college entrance exam score(s)."
+   },
+   "floor_sat": {
+    "source": "Tufts University School of Medicine, Early Assurance Program https://medicine.tufts.edu/admissions-financial-aid/admission-program/doctor-medicine/special-md-admissions-options/early-assurance-program",
+    "status": "verified",
+    "value": "No published minimum \u2014 competitive profile labeled as such: Tufts states most accepted EAP applicants have a combined SAT Critical Reading and Math score above 1400. Applicants must report their college entrance exam score(s) even if Tufts undergraduate admission was test-optional."
+   },
+   "in_state_preference": {
+    "source": "Tufts University School of Medicine, Early Assurance Program https://medicine.tufts.edu/admissions-financial-aid/admission-program/doctor-medicine/special-md-admissions-options/early-assurance-program",
+    "status": "verified",
+    "value": "No Massachusetts residency preference \u2014 eligibility is institutional: Traditional MD Program EAP is open only to sophomores at Tufts University. (The separate Maine Track is restricted to sophomores at Bates, Bowdoin, Colby and University of Maine campuses, who are eligible for the Maine Track only.)"
+   },
+   "notes": "EARLY ASSURANCE, NOT high-school direct entry: sophomores apply for the entering MD class two years later; students complete 4 years undergraduate + 4 years MD (8 years) and may not advance matriculation by graduating in three years. Admission is conditional on maintaining the 3.7 GPA / grade standards above. MCAT: historically not required, and current official page states EAP entrants will not be required to sit the MCAT before matriculation \u2014 BUT applicants receiving a conditional acceptance during or after the 2027-2028 academic year will be required to score a minimum of 510 overall on the MCAT (with 50th-percentile-or-above section scores in BBFL, CPBS and PSBB, maximum 2 attempts, no superscoring) before final acceptance. Commitment is non-binding at admission and becomes binding in the fall of senior year, when the student files the AMCAS special-program application that precludes applying to other medical schools for that entering year.",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "state": "Massachusetts",
+   "university": "Tufts University School of Medicine"
+  },
+  {
+   "university": "Michigan State University College of Human Medicine",
+   "college_department": "Early Assurance Program (EAP), including the Early Assurance Opportunity (EAO) for Michigan State University undergraduates \u2014 Michigan State University College of Human Medicine with Michigan partner colleges and universities (undergraduate phase at the student's partner institution or at MSU)",
+   "state": "Michigan",
+   "city": "East Lansing",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No state-residency rule is published for EAP; eligibility runs through enrollment at a Michigan partner institution (all partners are Michigan colleges/universities, so the route is Michigan-based in practice). Published preference within EAP is mission-based, not residency-based: first-generation college students, graduates of low-income high schools, students eligible for or receiving Pell/institutional need-based grants, graduates of underserved urban or rural areas, and students demonstrating interest in a high-need specialty or practice with an underserved population.",
+    "source": "Michigan State University College of Human Medicine, Early Assurance Program https://mdadmissions.msu.edu/programs/eap.html"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No SAT floor \u2014 EAP is applied for in the junior year (or the year before completing the first bachelor's degree) from the college record; no SAT requirement appears in the official EAP criteria. An MCAT minimum (500) and a situational judgment test (CASPer or AAMC PREview) are required instead.",
+    "source": "Michigan State University College of Human Medicine, Early Assurance Program https://mdadmissions.msu.edu/programs/eap.html"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No ACT floor \u2014 EAP is applied for in the junior year (or the year before completing the first bachelor's degree) from the college record; no ACT requirement appears in the official EAP criteria. An MCAT minimum (500) and a situational judgment test (CASPer or AAMC PREview) are required instead.",
+    "source": "Michigan State University College of Human Medicine, Early Assurance Program https://mdadmissions.msu.edu/programs/eap.html"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Application minimums (must be met at time of application and are also the matriculation academic standards): overall GPA 3.0 or higher and science/BCPM GPA 3.0 or higher; prerequisite courses must be completed before matriculation with no grade below 2.0 (C+ or higher, 2.3, for the listed upper-level biology/biochemistry/physics prerequisites per the EAP FAQ). MCAT 500 or higher with each subsection 125 or higher is also required.",
+    "source": "Michigan State University College of Human Medicine, Early Assurance Program https://mdadmissions.msu.edu/programs/eap.html ; MSU CHM Early Assurance Program Frequently Asked Questions https://mcusercontent.com/9f1532fd3cc82d51b30c5affa/files/60d27392-813c-7228-3b18-58ba9694a7f4/EAP_FAQ.pdf"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate-phase fees vary by partner institution. Anchor institution Michigan State University, AY 2025-2026: tuition and required fees $17,256/year for Michigan residents and $44,640/year for nonresidents (AAUDE/Big Ten tuition survey figures; MSU's own Controller rate history lists the Fall 2025 in-state freshman flat rate at $8,458 per semester for 12-18 credits, with higher flat rates for upperclassmen). Students at partner colleges pay their own institution's rates.",
+    "source": "2025-26 Academic Year Tuition & Required Fees at Public Big Ten Universities (AAUDE survey) https://provost.uiowa.edu/sites/provost.uiowa.edu/files/2026-04/Finance_Tuition_BigTen.pdf ; Michigan State University Controller, Tuition Rate History https://controller.msu.edu/student-accounts/tuition-rate-history"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "Program-published EAP outcomes (not a single-cycle official rate): approximately 50-60% of Early Assurance applicants are interviewed and generally 25-30% receive an acceptance offer, versus roughly 10% interviewed and 5-6% accepted in the regular cycle. MSU Today reported about 20 students entering per year through EAP/EAO out of 190 first-year seats (7,983 applications) in 2019.",
+    "source": "MSU CHM Early Assurance Program Frequently Asked Questions https://mcusercontent.com/9f1532fd3cc82d51b30c5affa/files/60d27392-813c-7228-3b18-58ba9694a7f4/EAP_FAQ.pdf ; MSUToday, College of Human Medicine Early Assurance Program expands (2019) https://msutoday.msu.edu/news/2019/06/college-of-human-medicine-early-assurance-program-expands"
+   },
+   "notes": "Structure: not accelerated and not high-school entry. Juniors or seniors pursuing their first bachelor's degree at a CHM partner institution apply (no-cost application, portal opens in December; endorsement packet with transcripts and 3-5 letters from the home institution's premedical adviser; dedicated Early Assurance interview day in late Feb/early Mar; conditional decisions in spring, final after MCAT). Accepting an offer is binding \u2014 accepted students commit to CHM and may not apply to other AMCAS schools \u2014 but they gain first-choice pre-clerkship campus (East Lansing or Grand Rapids), may defer one year, and unsuccessful EAP applicants may enter the regular AMCAS cycle without delay. MSU's own undergraduates enter via the parallel Early Assurance Opportunity (EAO/Mission Smart), including Grand Rapids Community College students who transfer to MSU. PARTNER LIST (evolves; confirm with the home pre-health adviser): documented partners include Alma College, Aquinas College, Calvin University, Grand Rapids Community College/Grand Valley State University, Grand Valley State University, Hope College, Kettering University, Lake Superior State University (with Bay Mills Community College, agreement effective May 1, 2025), Lawrence Technological University, Michigan Technological University, Northern Michigan University, Saginaw Valley State University, University of Detroit Mercy, University of Michigan-Dearborn, and University of Michigan-Flint. Medical school city/state are East Lansing, Michigan (CHM's home; pre-clerkship also in Grand Rapids)."
+  },
+  {
+   "university": "Saint Louis University School of Medicine",
+   "college_department": "Medical Scholars Program \u2014 Saint Louis University (undergraduate study at Saint Louis University) with Saint Louis University School of Medicine",
+   "state": "Missouri",
+   "city": "St. Louis",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No residency restriction or preference is stated on the official program pages; the program is for students admitted to Saint Louis University as undergraduates, regardless of state of residence.",
+    "source": "Saint Louis University, Medical Scholars Program \u2014 http://busyadults.slu.edu/scholars/medical-scholars/index.php"
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "No numeric high-school GPA or test-score minimum is published for entry (see notes). Continuation requirement: maintain a minimum 3.65 cumulative GPA and a 3.65 math/science GPA, calculated at the end of each academic year, in every year of the program.",
+    "source": "Saint Louis University, Medical Scholars Requirements \u2014 https://www.slu.edu/scholars/medical-scholars/overview.php"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase, 2025-26: tuition $56,960, plus $1,000 fees (private university; same rate for in-state and out-of-state students).",
+    "source": "Saint Louis University, Cost of Attendance \u2014 https://fs.slu.edu/financial-aid/tuition-and-costs/cost-of-attendance.php"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "High-school direct entry (apply by Dec 1 of the senior year through the Billiken Gateway portal, decisions in March, confirm by May 1), with a second entry point: current SLU freshmen may apply during freshman year to become Scholars in sophomore year. CRITICAL COUNSELING POINT: despite the 'early-assurance' label, SLU states expressly that the program 'does not guarantee acceptance to the School of Medicine' \u2014 it provides preparation privileges, advising, shadowing, and an early application route. Scholars apply through AMCAS in the junior year applying EXCLUSIVELY to SLU School of Medicine (applying elsewhere forfeits any early-acceptance offer), interview with the School of Medicine at the end of junior year, and that interview is the critical final step for a conditional acceptance, which is contingent on completing an approved bachelor's degree at SLU \u2014 the program does not shorten time to degree (4+4). The MCAT is required of all Scholars regardless of admission status (taken January of junior year to August of senior year); no numeric MCAT minimum is published on the current requirements page. Entry standard as currently published is qualitative only: 'an outstanding academic record with only As and Bs in math and science courses,' plus two essays, a resume, and two letters of recommendation \u2014 SLU publishes no SAT/ACT floor on its current pages (older SLU catalogs listed SAT 1330 / ACT 30, but that figure could not be confirmed on a current page, so floor_sat/floor_act are needs_verification rather than carried forward). Continuation is demanding: 3.65 cumulative and 3.65 math/science GPA each year, 30 standard letter-grade credit hours per year (28 in junior/senior years) excluding pass/fail, summer, AP/dual and examination credit, all math and science courses taken at SLU's main campus (no AP/dual credit accepted for biology, chemistry or physics), Medical Scholars Seminar in sophomore fall, and at least one upper-division science course each semester of senior year. Approved majors are restricted by college (any Arts & Sciences major; specified majors in Public Health & Social Justice, Doisy Health Sciences, and Science & Engineering). About half of Scholars historically leave the program by choice; SLU notes roughly one third of its medical school class each year are former SLU undergraduates (not a program acceptance rate). No program applicant/seat counts are published, so acceptance_rate is needs_verification."
+  },
+  {
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "bs_required": true,
+   "city": "St. Louis",
+   "college_department": "University Scholars Program in Medicine (dual admission from high school) \u2014 undergraduate phase at Washington University in St. Louis",
+   "expected_gpa": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "in_state_preference": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "DISCONTINUED \u2014 do not apply. The University Scholars Program in Medicine, a high-school dual-admission program that guaranteed WashU Medicine admission conditional on maintaining a 3.8 undergraduate GPA, achieving a very high MCAT score (36 on the pre-2015 scale, later stated at or above the 97th percentile), and a successful medical school admissions interview, is no longer offered. It does not appear on WashU's current undergraduate admissions or Office of Scholar Programs pages (which list only the Danforth, Ervin and Rodriguez Signature Scholar Programs and the Nemerov Writing Scholars Program), its former admissions page has been removed, and secondary reporting states it was phased out / is no longer offered (see batch-c-notes.md for the full evidence trail, including WashU's own past-tense references to the program). Historical requirements are deliberately NOT recorded in the sourced fields above, because presenting them as current would mislead; all six sourced fields are left needs_verification per the discontinued-program convention. Students already admitted under the program were to be carried through as the program phased out.",
+   "program_duration_years": "8",
+   "program_status": "discontinued",
+   "state": "Missouri",
+   "university": "Washington University School of Medicine in St. Louis"
+  },
+  {
+   "university": "East Carolina University Brody School of Medicine",
+   "college_department": "Early Assurance Program in Medicine (Early Assurance in Medicine / EAM) - ECU Honors College (undergraduate, Greenville) in partnership with the Brody School of Medicine; additional partner routes at UNC Pembroke and North Carolina A&T State University",
+   "state": "NC",
+   "city": "Greenville",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Restricted to North Carolina residents: ECU's Honors College states Early Assurance consideration is restricted to North Carolina residents, and the medicine application is open only to current ECU Honors College students in their second year.",
+    "source": "East Carolina University Honors College, Honors Eligible Students https://honors.ecu.edu/honors-eligible/ ; ECU Graduate School, Admissions (Early-Assurance description) https://gradschool.ecu.edu/admissions/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No SAT floor published for the current Early Assurance in Medicine application, which is made in the second undergraduate year and is GPA-based; no SAT criterion appears in ECU's current official program descriptions. (Historical Honors College invitation criteria are a separate, earlier admissions step and are not an EAM floor.)",
+    "source": "East Carolina University Honors College, Honors Eligible Students https://honors.ecu.edu/honors-eligible/"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No ACT floor published for the current Early Assurance in Medicine application, which is made in the second undergraduate year and is GPA-based; no ACT criterion appears in ECU's current official program descriptions.",
+    "source": "East Carolina University Honors College, Honors Eligible Students https://honors.ecu.edu/honors-eligible/"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Minimum GPA of 3.5 overall and 3.5 in science by the end of the fall semester of the second year to apply, with Honors College good standing maintained through graduation (program criteria as published for the ECU Honors/Brody Early Assurance in Medicine program; partner-school Brody listings state the same 3.5 overall / 3.5 science requirement).",
+    "source": "BeMo Academic Consulting, Medical Schools with Early Assurance Programs (Brody School of Medicine EAP entry, compiled from ECU/Brody program requirements) https://bemoacademicconsulting.com/blog/definitive-guide-to-early-assurance-programs-for-medical-school ; corroborated by International Medical Aid, How to Get Into ECU Brody School of Medicine (2026-2027), checked against Brody pages Oct 2026 https://medicalaid.org/blog/how-to-get-into-ecu-brody-school-of-medicine-the-definitive-guide-2023/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at East Carolina University, AY 2025-2026 tuition and fees: $7,593/year for North Carolina (in-state) entering students and $23,870/year for non-resident entering students (continuing on-campus students: $7,438 in-state / $23,715 out-of-state). Note the EAM route itself is restricted to NC residents.",
+    "source": "East Carolina University Office of Financial Aid, Estimated Cost of Attendance (2025-26 Undergraduate) https://financialaid.ecu.edu/estimated-cost-of-attendance-coa/"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No acceptance-rate percentage published. Seats-only: Brody's entering-class estimate allocates about 5 Early Assurance seats in an entering class of about 100 (AAMC MSAR school-reported estimate for the 2027 entering class, as compiled by International Medical Aid); ECU's program description states selected students are guaranteed a seat in a specific MD cohort on completing the undergraduate degree and program requirements.",
+    "source": "International Medical Aid, How to Get Into ECU Brody School of Medicine (2026-2027) https://medicalaid.org/blog/how-to-get-into-ecu-brody-school-of-medicine-the-definitive-guide-2023/"
+   },
+   "notes": "Undergraduate-entry early assurance (not high-school entry in its current form): applications for medicine are open only to students currently enrolled and in good standing in ECU's Honors College, during their second year at ECU (criteria assessed by end of fall semester of year 2, including at least 20 credit hours of prerequisites). ECU's Graduate School/Honors pages state selected Early Assurance students are guaranteed entry into the Brody School of Medicine on completion of the undergraduate degree provided they satisfy program requirements, reserving a space in an entering class four years ahead (4+4 = 8 years; bachelor's required). Brody partner listings also require an MCAT of 500 (or the current regular-admission standard) and completion of prerequisites by end of year 3 for partner scholars. Parallel guaranteed-seat partnerships exist with UNC Pembroke and North Carolina A&T State University. Restricted to North Carolina residents (ECU Honors route)."
+  },
+  {
+   "university": "Wake Forest University School of Medicine",
+   "college_department": "Early Assurance Program (EAP) - undergraduate study at Wake Forest University (Winston-Salem) in partnership with Wake Forest University School of Medicine",
+   "state": "NC",
+   "city": "Winston-Salem",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No North Carolina residency restriction or in-state preference for the EAP: eligibility is restricted to Wake Forest University undergraduates who are U.S. citizens or permanent residents; the medical school is private and states no residency rule (Class of 2030 matriculants were majority out-of-state).",
+    "source": "Wake Forest University Prehealth, Early Assurance Program - Wake Forest University School of Medicine https://prehealth.wfu.edu/be-competitive/early-assurance-program-wake-forest-school-of-medicine/ ; corroborated by International Medical Aid, How to Get Into Wake Forest School of Medicine (2026-2027), checked against WFUSM pages Nov 2026 https://medicalaid.org/blog/how-to-get-into-wake-forest-university-school-of-medicine-the-definitive-guide/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No SAT floor published and no SAT required: EAP eligibility is based on undergraduate record after the sophomore year (overall and science GPA), not on high school test scores, per the official EAP page.",
+    "source": "Wake Forest University Prehealth, Early Assurance Program - Wake Forest University School of Medicine https://prehealth.wfu.edu/be-competitive/early-assurance-program-wake-forest-school-of-medicine/"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No ACT floor published and no ACT required: EAP eligibility is based on undergraduate record after the sophomore year (overall and science GPA), not on high school test scores, per the official EAP page.",
+    "source": "Wake Forest University Prehealth, Early Assurance Program - Wake Forest University School of Medicine https://prehealth.wfu.edu/be-competitive/early-assurance-program-wake-forest-school-of-medicine/"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Minimum overall GPA of 3.2 and overall science GPA of 3.2 required to apply (verified each semester); the page stresses 3.2 is only the application minimum and does not guarantee admission. Accepted students must continue the same or better academic excellence.",
+    "source": "Wake Forest University Prehealth, Early Assurance Program - Wake Forest University School of Medicine https://prehealth.wfu.edu/be-competitive/early-assurance-program-wake-forest-school-of-medicine/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at Wake Forest University (private; same rate for all students, no in-state/out-of-state differentiation), AY 2026-2027: tuition and fees $73,170/year (tuition alone $71,894/year per the Academic Bulletin).",
+    "source": "Wake Forest University Admissions, Costs and Aid (2026-27) https://accepted.admissions.wfu.edu/affordability/ ; Wake Forest University Academic Bulletin, Tuition and Fees https://bulletin.wfu.edu/undergraduate/procedures/tuition-fees/"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "College-entry? No - undergraduate-entry early assurance: well-qualified Wake Forest University undergraduates apply after completing the sophomore year (via AMCAS with Pre-Health Committee recommendation and medical school pre-approval; AMCAS deadline Oct 15, secondary Nov 30) for conditional early acceptance, entering the School of Medicine after the senior year (4+4 = 8 years; bachelor's completed first). Guarantee conditions: acceptance is conditional until the student takes the MCAT and scores at or above the minimum approved for their admissions cycle before matriculation, completes remaining prerequisites, maintains academic excellence and high ethical conduct, and agrees not to apply to any other medical school. U.S. citizens/permanent residents only. The School of Medicine also operates a Charlotte campus; the EAP is administered through the Winston-Salem school. No EAP applicant/seat counts are published, so acceptance_rate is needs_verification."
+  },
+  {
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "source": "Touro University Lander College of Arts & Sciences Tuition & Fees https://las.touro.edu/admissions--aid/tuition/",
+    "status": "verified",
+    "value": "Undergraduate phase at Touro Lander College of Arts & Sciences, 2026-2027: total annual tuition and fees $19,440 (tuition $18,940 for full-time 12-18 credits, fall and spring)"
+   },
+   "bs_required": true,
+   "city": "Valhalla",
+   "college_department": "Medical Honors Pathway (MHP) \u2014 Touro University undergraduate partners: Lander College of Arts & Sciences (Flatbush), Lander College for Men, Lander College for Women; entry as graduating high school seniors",
+   "expected_gpa": {
+    "source": "Touro University Lander College of Arts & Sciences Medical Honors Pathway https://las.touro.edu/academics/pathways--honors/medical-honors-pathway/",
+    "status": "verified",
+    "value": "Application minimum: unweighted high school GPA at least 3.7. Continuation/matriculation: cumulative GPA at least 3.5 overall and in the sciences at the end of each year of the baccalaureate component, plus MCAT at least 509 with no subsection below 125 and at least 40 hours of clinical experience"
+   },
+   "floor_act": {
+    "source": "Touro University NYSCAS Medical Honors Pathway Admission Requirements https://nyscas.touro.edu/academics/pathways/medical-honors-pathway/admissions/",
+    "status": "verified",
+    "value": "Published minimum ACT Composite 31"
+   },
+   "floor_sat": {
+    "source": "Touro University NYSCAS Medical Honors Pathway Admission Requirements https://nyscas.touro.edu/academics/pathways/medical-honors-pathway/admissions/ and Lander College for Women https://lcw.touro.edu/academics/honors/medical-honors-pathway/application--admission-requirements/",
+    "status": "verified",
+    "value": "Published minimum SAT (math/verbal) 1400 for Lander College of Arts & Sciences / NYSCAS applicants (1410 stated on Lander College for Women page)"
+   },
+   "in_state_preference": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "Combined baccalaureate-MD pathway listed by New York Medical College itself under Academic Articulation Agreements on its School of Medicine admissions page. Applicants who meet the academic standards are interviewed by a member of the NYMC Admissions Committee after admission to Touro. Students who stay on track and meet all academic requirements receive early assurance of admission to the NYMC MD program (Touro LAS Biology page); matriculation requires the GPA, MCAT, clinical-experience and professionalism conditions above and completion of the bachelor's degree.",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "state": "NY",
+   "university": "New York Medical College"
+  },
+  {
+   "university": "University of Nevada, Reno School of Medicine",
+   "college_department": "Professions in Medicine (PiM) Honors Certificate Program with PiM + Assured Seat track \u2014 University of Nevada, Reno Honors College (undergraduate) with University of Nevada, Reno School of Medicine (UNR Med)",
+   "state": "Nevada",
+   "city": "Reno",
+   "program_duration_years": "9",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No residency restriction is published for PiM or the Assured Seat itself; entry is through admission to the University of Nevada, Reno and its Honors College. Separately, UNR Med's MD admissions give strong preference to Nevadans and consider out-of-state applicants only if they are legal residents of 10 Western states (AK, AZ, CA, ID, MT, NM, OR, UT, WA, WY) or have a qualifying Nevada tie, so Assured Seat holders must still satisfy UNR Med matriculation eligibility.",
+    "source": "UNR Med, Professions in Medicine https://med.unr.edu/education/doctor-of-medicine-program/pim-certificate ; residency categories as summarized in International Medical Aid, How to Get Into UNR Med (checked Oct 29, 2026, from UNR Med/AAMC MSAR) https://medicalaid.org/blog/how-to-get-into-the-university-of-nevada-reno-school-of-medicine-the-definitive-guide-2023/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No SAT floor \u2014 the Assured Seat is applied for in the sophomore year from the student's college record, and the University of Nevada, Reno does not require ACT/SAT scores for freshman admission (scores are only recommended for scholarships and placement). No PiM-specific SAT minimum is published.",
+    "source": "UNR Med, Professions in Medicine https://med.unr.edu/education/doctor-of-medicine-program/pim-certificate ; University of Nevada, Reno, Explore the University (admissions FAQ: ACT/SAT not required) https://www.unr.edu/explore?utm_source=ig&utm_medium=paid_social&utm_campaign=fyr_prospects_wiche_meta&utm_content=savings_video_1026&utm_source_platform=Instagram_Stories&utm_id=120234259168890532&utm_term=120234259168960532"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No ACT floor \u2014 the Assured Seat is applied for in the sophomore year from the student's college record, and the University of Nevada, Reno does not require ACT/SAT scores for freshman admission (scores are only recommended for scholarships and placement). No PiM-specific ACT minimum is published.",
+    "source": "UNR Med, Professions in Medicine https://med.unr.edu/education/doctor-of-medicine-program/pim-certificate ; University of Nevada, Reno, Explore the University (admissions FAQ: ACT/SAT not required) https://www.unr.edu/explore?utm_source=ig&utm_medium=paid_social&utm_campaign=fyr_prospects_wiche_meta&utm_content=savings_video_1026&utm_source_platform=Instagram_Stories&utm_id=120234259168890532&utm_term=120234259168960532"
+   },
+   "expected_gpa": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at the University of Nevada, Reno, AY 2025-2026 (full-time): Nevada resident tuition $8,656/year plus fees $1,642/year = $10,298/year tuition and fees; non-resident tuition $27,288/year plus fees $1,642/year = $28,930/year tuition and fees.",
+    "source": "University of Nevada, Reno, Office of Student Financial Aid and Scholarships, 2025-2026 Academic Year Cost of Attendance https://www.unr.edu/financial-aid/cost-of-attendance/previous"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No acceptance rate or applicant count published for PiM + Assured Seat (seats-only figure recorded as such): UNR Med describes the cohort only as 'a selected few' each year. AAMC MSAR-derived reporting counts 5 early-assurance matriculants in UNR Med's 2025 entering class and about 6 planned early-assurance entrants for 2026-2027, out of a total entering class of 72.",
+    "source": "UNR Med, Professions in Medicine https://med.unr.edu/education/doctor-of-medicine-program/pim-certificate ; International Medical Aid, How to Get Into UNR Med (AAMC MSAR 2026 edition, 2025 entering class) https://medicalaid.org/blog/how-to-get-into-the-university-of-nevada-reno-school-of-medicine-the-definitive-guide-2023/"
+   },
+   "notes": "CURRENT ROUTE BUILT (history recorded): UNR Med's former 7-year BS-MD Pathway Program (3 years undergraduate + 4 years MD, high-school entry, launched 2007) is discontinued \u2014 UNR Med first put the BS-MD Pathway on pause for a comprehensive review and no longer offers a BS/MD program. The current route is PiM + Assured Seat: students enter UNR and the Honors College, join the PiM Honors Certificate in Year 1, and apply (by invitation, with application and interview) for an Assured Seat during sophomore year / before junior year. Keeping the seat requires meeting ongoing academic and professional benchmarks, completing PiM requirements and all UNR Med prerequisites, MCAT preparation in senior year, and graduating with an Honors Baccalaureate and the PiM Certificate. DURATION FLAG: the official Honors College roadmap places Assured Seat students in an accelerated master's in Year 5 before starting UNR Med, and the track's published outcomes list a Master's Degree alongside the Honors Baccalaureate and PiM Certificate \u2014 hence 9 years as published (4 undergraduate + 1 master's + 4 MD); whether the master's year is mandatory for every Assured Seat holder is not stated explicitly and should be confirmed with Honors advising (honorsadvising@unr.edu). GPA FLAG: neither PiM page publishes a numeric GPA benchmark for Assured Seat application or continuation ('academic and GPA readiness' / 'ongoing benchmarks' only), so expected_gpa is left needs_verification rather than substituting UNR Med's regular-MD minimums."
+  },
+  {
+   "university": "Albert Einstein College of Medicine",
+   "college_department": "Yeshiva University\u2013Einstein Medical Scholars Program (YU-Einstein Medical Scholars) \u2014 undergraduate study at Yeshiva University (Stern College for Women or Yeshiva College honors programs) with the Albert Einstein College of Medicine",
+   "state": "New York",
+   "city": "Bronx",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No in-state preference: Yeshiva University is private and the official program page sets eligibility by citizenship status only \u2014 U.S. citizens, lawful permanent residents (not pending or conditional), and students with asylee status are eligible; no New York residency criterion is published.",
+    "source": "Yeshiva University, Einstein Medical Scholars Program https://go.yu.edu/einstein-medical-scholars-program"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "1480 minimum SAT (combined Critical Reading and Math) \u2014 published eligibility minimum on the official program page.",
+    "source": "Yeshiva University, Einstein Medical Scholars Program https://go.yu.edu/einstein-medical-scholars-program"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "33 minimum ACT \u2014 published eligibility minimum on the official program page.",
+    "source": "Yeshiva University, Einstein Medical Scholars Program https://go.yu.edu/einstein-medical-scholars-program"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Application minimum (high school): cumulative GPA of 94 or better (on Yeshiva's 100-point scale). Continuation requirement: maintain a 3.75 overall GPA and a 3.75 science GPA at Yeshiva University, complete 32 credits of BCPM pre-medical coursework at YU, and score a minimum of 515 on the MCAT.",
+    "source": "Yeshiva University, Einstein Medical Scholars Program https://go.yu.edu/einstein-medical-scholars-program"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at Yeshiva University (private; same rate for all students, no in-state/out-of-state differentiation), AY 2026-2027: tuition $49,550/year plus mandatory undergraduate fees $4,950/year = $54,500/year total tuition and fees.",
+    "source": "Yeshiva University Catalog, Undergraduate Tuition and Fees https://yu.smartcatalogiq.com/en/current/university-catalog/tuition-and-financial-aid/undergraduate-tuition-and-fees"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "High-school direct entry (senior year) early-assurance program, NOT a guaranteed-admission program: Yeshiva's own page states these are early assurance, not guaranteed admission, and participants must commit exclusively to this pathway. Applicants must also be admitted to a YU honors program (S. Daniel Abraham Honors Program at Stern College for Women or Jay and Jeanie Schottenstein Honors Program at Yeshiva College); Sy Syms School of Business applicants are ineligible, and a science-related major is required. Students must complete their undergraduate education at Yeshiva (minimum 3 years on the New York campus; students who spend a year in Israel must return to the NY campus). Continuation: 3.75 overall and science GPA, summer research/clinical experience, MCAT minimum 515, and a successful Einstein interview/application in the matriculation year. Notable benefit: medical school tuition at Einstein is now tuition-free. No program-specific acceptance rate or cohort size is published on the official page, so acceptance_rate is needs_verification."
+  },
+  {
+   "acceptance_rate": {
+    "source": "Icahn School of Medicine at Mount Sinai, Early Assurance Admissions Programs (FlexMed interview procedures) https://icahn.mssm.edu/education/admissions/md-program/early-assurance",
+    "status": "verified",
+    "value": "No percentage rate or number accepted published. Icahn's official page states it interviews approximately 80 to 100 students each year from a pool of approximately 800 FlexMed applicants (an interview rate of roughly 1 in 10); the number offered admission is not published."
+   },
+   "annual_fees": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "bs_required": true,
+   "city": "New York City",
+   "college_department": "The Donald and Vera Blinken FlexMed Program (early assurance) \u2014 undergraduate phase at the student's own accredited four-year college/university in the United States or Canada (any institution, any major); students apply in the winter of sophomore year",
+   "expected_gpa": {
+    "source": "Icahn School of Medicine at Mount Sinai, Early Assurance Admissions Programs (FlexMed eligibility and after-acceptance protocol) https://icahn.mssm.edu/education/admissions/md-program/early-assurance",
+    "status": "verified",
+    "value": "Application minimum: cumulative college GPA of 3.6 or higher, plus one academic year of college biology or college chemistry completed with a grade of B or higher (AP/IB credit does not count). Continuation after acceptance: maintain an annual cumulative GPA of 3.75 and a cumulative science GPA of 3.75 or higher, with at least a B in all required courses."
+   },
+   "floor_act": {
+    "source": "Icahn School of Medicine at Mount Sinai, Early Assurance Admissions Programs (FlexMed eligibility) https://icahn.mssm.edu/education/admissions/md-program/early-assurance",
+    "status": "verified",
+    "value": "No hard floor \u2014 strong preference for ACT \u2265 32 (published preference, not a minimum). SAT and/or ACT must have been completed and all scores submitted."
+   },
+   "floor_sat": {
+    "source": "Icahn School of Medicine at Mount Sinai, Early Assurance Admissions Programs (FlexMed eligibility) https://icahn.mssm.edu/education/admissions/md-program/early-assurance",
+    "status": "verified",
+    "value": "No hard floor \u2014 strong preference for SAT \u2265 1400 (published preference, not a minimum). SAT and/or ACT must have been completed and all scores submitted."
+   },
+   "in_state_preference": {
+    "source": "Icahn School of Medicine at Mount Sinai, Early Assurance Admissions Programs (FlexMed eligibility) https://icahn.mssm.edu/education/admissions/md-program/early-assurance",
+    "status": "verified",
+    "value": "No state residency preference \u2014 national pool: open to students at any accredited four-year college/university in the United States or Canada, in any academic area of study. Applicants must be U.S. citizens or permanent residents and be entering their second year of full-time study toward a first bachelor's degree."
+   },
+   "notes": "EARLY ASSURANCE, NOT high-school direct entry: students apply in the winter of sophomore year (current cycle deadline January 14, 2027) and receive decisions in July. The program does not accelerate the timeline \u2014 students complete the full bachelor's degree (4 years undergraduate + 4 years MD = 8 years; a 1-2 year deferral before matriculation may be approved). MCAT is waived and, once accepted, students are NOT permitted to take the MCAT; applying to other medical schools through AMCAS requires withdrawing the FlexMed acceptance. Undergraduate-phase tuition cannot be stated as a single figure because the undergraduate phase is completed at the student's own institution, which varies by applicant \u2014 annual_fees is therefore needs_verification by design. After acceptance students must complete specified prerequisites (biology, general chemistry, organic chemistry, biochemistry, writing-intensive English, physics, statistics, lab work) and 100 hours of clinical experience before matriculation.",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "state": "New York",
+   "university": "Icahn School of Medicine at Mount Sinai"
+  },
+  {
+   "university": "Jacobs School of Medicine and Biomedical Sciences at the University at Buffalo",
+   "college_department": "Early Opportunity Program in Medicine (EOPIM) \u2014 Early Assurance Program, Jacobs School of Medicine and Biomedical Sciences at the University at Buffalo, with partner undergraduate institutions including the University at Buffalo, Canisius University, D'Youville University, Niagara University, Tougaloo College, and Rochester Institute of Technology",
+   "state": "New York",
+   "city": "Buffalo",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No New York residency restriction or preference is published for EOPIM; eligibility is enrollment as a sophomore at an EOPIM partner institution and nomination by that institution. Applicants must be U.S. citizens or permanent residents \u2014 UB's medical school does not accept international applicants. The program is designed to expand the pool of economically and educationally disadvantaged students, with preference for candidates committed to improving health disparities in underserved communities.",
+    "source": "University at Buffalo Prehealth Advising, EOPIM https://www.buffalo.edu/content/www/prehealth/applications/eopim.html ; Jacobs School of Medicine and Biomedical Sciences, Early Assurance Program https://medicine.buffalo.edu/education/md/admissions/special-programs/early-assurance.html"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No SAT floor for EOPIM \u2014 nominees submit SAT/ACT scores only 'if you have taken them' as supporting materials; selection rests on the college record (3.5 GPA minimum). For context only (general UB undergraduate admission, not an EOPIM standard), UB's Common Data Set 2025-2026 middle-50% for enrolled first-years is SAT Reading & Writing 610-690 and Math 610-700.",
+    "source": "University at Buffalo Prehealth Advising, EOPIM https://www.buffalo.edu/content/www/prehealth/applications/eopim.html ; University at Buffalo Common Data Set 2025-2026 https://www.buffalo.edu/content/dam/www/oia/Common-Data-Sets/CDS_2025-26_v2.pdf"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No ACT floor for EOPIM \u2014 nominees submit SAT/ACT scores only 'if you have taken them' as supporting materials; selection rests on the college record (3.5 GPA minimum). For context only (general UB undergraduate admission, not an EOPIM standard), UB's Common Data Set 2025-2026 middle-50% ACT composite for enrolled first-years is 27-31.",
+    "source": "University at Buffalo Prehealth Advising, EOPIM https://www.buffalo.edu/content/www/prehealth/applications/eopim.html ; University at Buffalo Common Data Set 2025-2026 https://www.buffalo.edu/content/dam/www/oia/Common-Data-Sets/CDS_2025-26_v2.pdf"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Application minimum: overall GPA of 3.5 or higher AND science GPA of 3.5 or higher (3.500) at the time of application in sophomore year. A bachelor's degree must be completed before matriculation into the MD program.",
+    "source": "University at Buffalo Prehealth Advising, EOPIM https://www.buffalo.edu/content/www/prehealth/applications/eopim.html ; Jacobs School of Medicine and Biomedical Sciences, Early Assurance Program https://medicine.buffalo.edu/education/md/admissions/special-programs/early-assurance.html"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at the University at Buffalo (the home partner; other partners charge their own rates), AY 2025-2026: tuition $7,070/year in-state (New York) and $28,500/year out-of-state, plus required fees $3,966/year = tuition and fees of $11,036/year in-state and $32,466/year out-of-state.",
+    "source": "University at Buffalo Common Data Set 2025-2026, Section G https://www.buffalo.edu/content/dam/www/oia/Common-Data-Sets/CDS_2025-26_v2.pdf"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "Name note: the Jacobs School's early assurance program is formally the Early Opportunity Program in Medicine (EOPIM); the medical school's own page is titled 'Early Assurance Program.' It is a pre-admission program \u2014 successful completion leads to entry into the Jacobs MD program \u2014 aimed at economically/educationally disadvantaged students. Process (current cycle, UB undergraduates): express interest to the pre-health advisor by October of sophomore year; apply for nomination by UB's Prehealth Nomination Committee (nomination application due Dec 11, 2026, at noon for the current cycle); nominated students submit the EOPIM application by March 1 with 2-4 letters and transcripts. Students cannot apply directly \u2014 nomination by the partner institution is mandatory. Participants do research with a Jacobs faculty member, are paired with a medical-student peer mentor, and receive MCAT preparation support; the MCAT is still required for MD matriculation under the Jacobs School's general admissions requirements (no EOPIM-specific MCAT minimum is published). Partner list per Jacobs-compiled reporting: UB, Canisius University, D'Youville University, Niagara University, Tougaloo College (Mississippi), and Rochester Institute of Technology (RIT joined in 2025; RIT may nominate up to 6 students per year). No EOPIM applicant/seat/acceptance-rate figure is published by the Jacobs School, so acceptance_rate is needs_verification. SEPARATE PROGRAM WARNING: the Jacobs School's new Interview Assurance Program (from Fall 2026, for students in Jacobs School undergraduate majors, 3.75 GPA / MCAT 510) guarantees an interview only, not admission, and is not this early assurance program."
+  },
+  {
+   "university": "Northeast Ohio Medical University",
+   "college_department": "College of Medicine Early Assurance Program (Early Assurance Undergraduate Network) \u2014 Northeast Ohio Medical University (NEOMED) with ten Ohio partner institutions: University of Akron, Baldwin Wallace University, Cleveland State University, Hiram College, John Carroll University, Kent State University, Miami University, University of Mount Union, Walsh University, and Youngstown State University",
+   "state": "Ohio",
+   "city": "Rootstown",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No separate residency rule is published; the route is restricted by enrollment \u2014 NEOMED collaborates exclusively with ten Ohio institutions for Early Assurance, and students must be enrolled at one of them and be nominated by its designated liaison. Early Assurance privileges are forfeited on transfer to another institution.",
+    "source": "NEOMED College of Medicine, Early Assurance https://www.neomed.edu/medicine/admissions/paths/early-assurance/ ; NEOMED College of Medicine, Admissions Requirements for Early Assurance Candidates https://www.neomed.edu/medicine/admissions/paths/early-assurance/admission-requirements/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No SAT floor \u2014 Early Assurance is by nomination from the college record (students do not apply directly and are not admitted from high school); partner guidance states explicitly that high school grades are not considered for NEOMED early assurance.",
+    "source": "NEOMED College of Medicine, Early Assurance https://www.neomed.edu/medicine/admissions/paths/early-assurance/ ; Baldwin Wallace University, Medical School Early Assurance Program https://www.bw.edu/academics/undergraduate/medical-school-early-assurance/"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No ACT floor \u2014 Early Assurance is by nomination from the college record (students do not apply directly and are not admitted from high school); partner guidance states explicitly that high school grades are not considered for NEOMED early assurance.",
+    "source": "NEOMED College of Medicine, Early Assurance https://www.neomed.edu/medicine/admissions/paths/early-assurance/ ; Baldwin Wallace University, Medical School Early Assurance Program https://www.bw.edu/academics/undergraduate/medical-school-early-assurance/"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Matriculation standards for Early Assurance holders (AMCAS-verified): BOTH cumulative GPA and BCPM GPA at or above 3.4, with MCAT 506 or above, no major infractions, prerequisite completion, and 2 of 4 holistic experiences (50 hrs research, 50 hrs clinical, 200 hrs non-clinical employment, or 200 hrs non-clinical service/leadership). For the 2025 nomination cycle (2027 matriculation) an MCAT of 502-505 with both GPAs at/above 3.4 instead earned deferred acceptance contingent on completing NEOMED's Master of Foundations in Medicine; from the 2026 nomination cycle onward, falling below either threshold (GPA below 3.4 or MCAT below 506) means denial, with a master's-first deferred option available on request.",
+    "source": "NEOMED College of Medicine, Admissions Requirements for Early Assurance Candidates https://www.neomed.edu/medicine/admissions/paths/early-assurance/admission-requirements/ ; Miami University Mallory-Wilson Center, NEOMED EAP https://miamioh.edu/cas/centers-institutes/mallory-wilson-healthcare-education/partnerships/neomed-md-eap.html"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate-phase fees vary across the ten partner institutions (public and private). Example partner Kent State University (Kent Campus), AY 2025-2026: tuition and fees about $13,628/year for Ohio residents and about $23,791/year for non-Ohio residents (Kent State Fee Register: $6,813.80 per semester for 12-18 credits for the 2025-2026 Ohio-resident guarantee cohort, plus a $5,072.60 per-semester nonresident surcharge). Private partners (e.g., Baldwin Wallace, John Carroll, Walsh) charge substantially more; check the specific partner.",
+    "source": "Kent State University Fee Inventory / Fee Register 2025-2026 http://dam.assets.ohio.gov/image/upload/highered.ohio.gov/data/sb135/2026/KENT_Fee_Inventory.pdf ; Kent State University Bursar, Kent Campus Cost At-a-Glance https://www.kent.edu/bursar/kent-campus-non-golden-guarantee-cost-glance"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No program-wide acceptance rate published (seats-only figures recorded as such): the number of Early Assurance seats varies by partner institution. Partner-published examples: Youngstown State University's BaccMed program reports 20 NEOMED seats per matriculation year reserved for YSU-BaccMed students; the University of Mount Union reports Early Assurance for up to 2 seats per year.",
+    "source": "Youngstown State University, YSU-BaccMed FAQ http://ysu.edu/academics/sokolov-honors-college/ysu-baccmed/faq ; University of Mount Union, Medical Doctor Early Assurance Pathway https://www.mountunion.edu/academics/undergraduate-degrees/neomed-early-assurance-pathway"
+   },
+   "notes": "CURRENT ROUTE BUILT (history recorded): NEOMED's old direct Baccalaureate/M.D. program (the former Bacc/MD consortium, high-school entry) ended years ago; Kent State's official EAP page notes the current program is the 'EAP (formerly Baccalaureate/M.D.) collaboration' restructured as a two-step, nomination-based reservation. How it works now: undergraduates at a partner institution (at least sophomore standing; Kent State requires at least one academic year enrolled) are nominated by the campus liaison, apply via PostbacCAS, interview with NEOMED, and may receive a reserved future seat \u2014 early assurance is a seat reservation, not admission itself. Holders later apply via AMCAS under the Early Assurance plan (binding: applying to other AAMC schools forfeits the reservation; AMCAS deadline Sept 1 of the preceding year at Mount Union's published guidance) and must meet the GPA/MCAT/holistic standards in expected_gpa and complete a bachelor's degree at the network school. All Early Assurance pathways at NEOMED are binding. Medical school location: Rootstown, Ohio (Portage County)."
+  },
+  {
+   "university": "University of Oklahoma College of Medicine",
+   "college_department": "Medical Humanities Scholars Program (MHSP) \u2014 University of Oklahoma Honors College (undergraduate study at the University of Oklahoma, Norman) with the University of Oklahoma College of Medicine",
+   "state": "Oklahoma",
+   "city": "Oklahoma City",
+   "program_duration_years": "7-8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No Oklahoma preference: the Honors College states, 'There is no major preference given to students from Oklahoma,' and the program draws applicants from over 30 states. Applicants must be U.S. citizens or resident aliens (green card holders) because the College of Medicine is a state-funded institution.",
+    "source": "University of Oklahoma Honors College, Medical Humanities Scholars Program \u2014 http://ou.edu/honors/programs/mhsp ; MHSP Letter to Applicants 2026 \u2014 https://www.ou.edu/content/dam/honors/docs/Letter%20to%20MHSP%20Applicants%202026%20revised.pdf"
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "No application GPA minimum is published (holistic review; applicants must first be admitted to OU and to the OU Honors College). Continuation/provisional-acceptance requirement: achieve an MCAT score and a GPA equal to or higher than the average MCAT score and GPA of the previous year's incoming OU College of Medicine class \u2014 typically an MCAT of approximately 510 and a science GPA of approximately 3.75.",
+    "source": "University of Oklahoma Honors College, Medical Humanities Scholars Program (FAQ) \u2014 http://ou.edu/honors/programs/mhsp"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase, 2026-27: tuition $5,532 in-state / $24,210 out-of-state, plus $4,953 required fees (OU charges full-time undergraduates a flat rate based on 15 credit hours).",
+    "source": "University of Oklahoma Common Data Set 2025-2026, Section G (Norman Campus) \u2014 https://ou.edu/content/dam/irr/docs/common-data-sets/norman-campus-only/2025-26-nc/IRR%20CDS-G.pdf"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No acceptance rate published. Published counts: the Honors College states it receives approximately 300 applications each year, invites 36 students to interview, and takes up to 10 students each year.",
+    "source": "University of Oklahoma Honors College, Medical Humanities Scholars Program (FAQ) \u2014 http://ou.edu/honors/programs/mhsp"
+   },
+   "notes": "High-school direct entry into a sequential BA/MD program run by the OU Honors College with the College of Medicine (undergraduate phase in Norman; the College of Medicine is in Oklahoma City). Students must be admitted to OU and the Honors College before the MHSP application can be considered; OU strongly recommends applying to the university by December 1, with the MHSP application closing January 15 (current cycle: interviews by Zoom in late March 2027, offers April-May 2027). Scholars may major in ANY subject and design an interdisciplinary program around the required Medical Humanities Minor (18 hours), with speaking proficiency in a world language expected, plus service learning and clinical experiences; an Honors College scholarship reimburses up to $2,000 of MCAT preparation. 'Provisional acceptance' means a seat is held at the College of Medicine if the Scholar reaches the prior entering class's average MCAT (typically ~510) and GPA (science GPA typically ~3.75) \u2014 a moving target, not a fixed floor. At the end of sophomore year Scholars must declare whether they will attend OU College of Medicine through the MHSP or instead apply as regular applicants to OU and other schools. The applicant letter describes MHSP as one of the few 7- or 8-year BA-MD programs (the bachelor's is completed first; a 7-year total reflects completing the BA in three years), hence duration 7-8. No SAT/ACT or GPA minimum is published anywhere on the official pages \u2014 the program states only 'a record of very high overall academic achievement' and reviews holistically \u2014 so floor_sat/floor_act are needs_verification."
+  },
+  {
+   "university": "Pennsylvania State University College of Medicine",
+   "college_department": "Early Assurance Program - undergraduate study at Pennsylvania State University (documented routes: Penn State Behrend and the Schreyer Honors College, University Park; agreements also exist with select other undergraduate colleges) in partnership with Penn State College of Medicine (Hershey)",
+   "state": "PA",
+   "city": "Hershey",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "1360 minimum SAT (published application criterion for the Penn State Behrend route; test scores are a required application component for this program even though Penn State general admission is test-optional).",
+    "source": "Penn State Behrend, Penn State College of Medicine Early Assurance Program http://behrend.psu.edu/school-of-science/academic-programs/pre-health-professions/programs/penn-state-college-of-medicine-early-assurance-program"
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Cumulative GPA of 3.6 at the end of the sophomore year required to apply (with eight of ten required math/science courses completed); after provisional acceptance students must maintain a cumulative GPA of 3.5.",
+    "source": "Penn State Behrend, Penn State College of Medicine Early Assurance Program http://behrend.psu.edu/school-of-science/academic-programs/pre-health-professions/programs/penn-state-college-of-medicine-early-assurance-program ; Schreyer Honors College Early Assurance timeline/requirements https://www.shc.psu.edu/assets/uploads/documents/Schreyer_Early_Assurance_Application_Accessible.pdf"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at Penn State University Park, AY 2025-2026 tuition (lower division, freshmen/sophomores): $20,468/year for Pennsylvania residents and $42,860/year for non-residents, plus the University Park student initiated fee of $315/semester ($630/year); upper-division and program-specific tuition is higher, and Commonwealth campuses such as Behrend charge lower rates - figures are campus-, division- and major-specific.",
+    "source": "Penn State University Tuition Information, Rates Effective 2025 Fall Semester (University Park) https://tuition.psu.edu/rates-effective-2025-fall-semester ; Penn State University Tuition Information, 2025-26 Student Initiated Fee https://tuition.psu.edu/2025-26-student-initiated-fee-semester"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "Undergraduate-entry early assurance (not college-entry, and distinct from the Penn State-Jefferson Premedical-Medical (PMM) program, whose medical school is Sidney Kimmel Medical College at Thomas Jefferson University, not Penn State College of Medicine): outstanding second-year Penn State students apply in the spring of the sophomore year (Schreyer Honors College route: application due April 15, College of Medicine interviews late July, decisions late August/early September) for provisional early acceptance to Penn State College of Medicine in Hershey. Structure is 4 undergraduate years + 4 MD years = 8 years. Guarantee conditions: formal acceptance is contingent on maintaining a cumulative GPA of 3.5, completing all remaining undergraduate degree and math/science requirements, continued personal integrity and a final transcript; admitted students must take the MCAT in the spring of the junior year and are expected to perform at or above the mean of the previous entering class. The College of Medicine states it has agreements with select undergraduate colleges including Schreyer Honors College. No ACT equivalent to the 1360 SAT criterion, no residency rule, and no applicant/seat counts are published on the official route pages, so floor_act, in_state_preference and acceptance_rate are needs_verification."
+  },
+  {
+   "university": "University of Pittsburgh School of Medicine",
+   "college_department": "Guaranteed Admission Program (GAP) \u2014 undergraduate study at the University of Pittsburgh (Pittsburgh campus) with the University of Pittsburgh School of Medicine",
+   "state": "Pennsylvania",
+   "city": "Pittsburgh",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "No Pennsylvania-residency preference is published. Eligibility is restricted by citizenship and campus: applicants must be U.S. citizens or lawful permanent residents (not pending or conditional); international students and applicants to Pitt's regional campuses are not eligible \u2014 the guarantee is only for domestic first-year students at the Pittsburgh campus.",
+    "source": "University of Pittsburgh School of Medicine, Guaranteed Admission Program https://www.medadmissions.pitt.edu/upsom-programs/guaranteed-admission-program ; University of Pittsburgh Admissions, Medicine Guarantee https://admissions.pitt.edu/guaranteed-admissions-programs/medicine/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "1500 minimum SAT (combined Evidence-Based Reading and Writing and Math) \u2014 published eligibility minimum; SAT or ACT scores are required for GAP review (test-optional applicants are not eligible).",
+    "source": "University of Pittsburgh School of Medicine, Guaranteed Admission Program https://www.medadmissions.pitt.edu/upsom-programs/guaranteed-admission-program"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "34 minimum ACT composite \u2014 published eligibility minimum; SAT or ACT scores are required for GAP review.",
+    "source": "University of Pittsburgh School of Medicine, Guaranteed Admission Program https://www.medadmissions.pitt.edu/upsom-programs/guaranteed-admission-program"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Application expectation (high school): no numeric GPA floor is published \u2014 applicants must earn 'the highest grade point average available at their high school in the context of a curriculum showing the greatest academic rigor possible.' Continuation requirements: maintain a 3.70 cumulative undergraduate GPA and a 3.70 BCPM GPA, complete the Pitt undergraduate degree within four years, and achieve a minimum composite MCAT score of 517 (within three attempts).",
+    "source": "University of Pittsburgh School of Medicine, Guaranteed Admission Program https://www.medadmissions.pitt.edu/upsom-programs/guaranteed-admission-program"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at the University of Pittsburgh (Pittsburgh campus), AY 2025-2026 per the university's Common Data Set: tuition $21,594/year for Pennsylvania residents and $43,328/year for out-of-state students, plus required fees of $2,155/year (totals $23,749 in-state / $45,483 out-of-state). Pitt tuition varies by undergraduate school, so school-specific rates differ from these CDS first-year figures.",
+    "source": "University of Pittsburgh Common Data Set 2025-2026 (Section G) https://www.ir.pitt.edu/sites/default/files/2026-07/2025-2026%20Pittsburgh%20Common%20Data%20Set.pdf"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "About 0.2% (secondary-source figures: over 7,000 applications for 10-15 spots per year). Pitt does not publish an official GAP acceptance rate, applicant count, or seat count on its program pages; the counts above are from a named secondary compilation and should be treated as approximate.",
+    "source": "Oriel Admissions, BS/MD Combined Medical Programs (secondary source) https://orieladmissions.com/bsmd-combined-medical-programs/"
+   },
+   "notes": "High-school direct entry. Multi-step process: Pitt undergraduate application due October 15, all materials (including SAT/ACT and STARS record) complete by November 1; selected students complete a School of Medicine supplemental application (due late January) and interview in March. Eligible undergraduate homes are the Dietrich School of Arts and Sciences (any major), the School of Public Health, Swanson School of Engineering (Bioengineering only), or the School of Computing and Information (Computational Biology only). The guarantee is a genuine guaranteed seat if all continuation conditions are met (3.70 cumulative and BCPM GPA, MCAT 517, prerequisites, ongoing medical/research/service experience, semesterly advising meetings); students apply through AMCAS in the junior year and may apply out to other medical schools, but must vacate the Pitt seat if they matriculate elsewhere. Widely regarded as one of the most selective BS/MD programs in the U.S."
+  },
+  {
+   "university": "University of South Carolina School of Medicine Greenville",
+   "college_department": "Early Assurance / Early Acceptance Program \u2014 University of South Carolina School of Medicine Greenville (SOMG) with South Carolina undergraduate partners, documented for University of South Carolina Columbia, Furman University, and Clemson University (confirm the current partner list with SOMG admissions / home pre-health advisers \u2014 see notes)",
+   "state": "South Carolina",
+   "city": "Greenville",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "South Carolina-centered: all documented EAP partners are South Carolina institutions, and SOMG \u2014 a public, state-assisted school \u2014 gives primary consideration to South Carolina residents in MD admissions generally (its Early Decision Program is open to South Carolina residents only). About 30% of each SOMG class comes from outside South Carolina through regular admission.",
+    "source": "University of South Carolina School of Medicine Greenville, Application Timeline (Early Decision open to SC residents only) https://sc.edu/study/colleges_schools/medicine_greenville/admissions/learn_how_to_apply/application_timeline/index.php ; International Medical Aid, Medical Schools in South Carolina (from SOMG admissions FAQ, checked Nov 10, 2026) https://medicalaid.org/blog/medical-schools-in-south-carolina-how-to-get-accepted-in-2023/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No SAT floor published \u2014 EAP entry is in the junior year from the college record at a partner institution; all SOMG MD applicants, including EAP applicants, must take the MCAT.",
+    "source": "Furman University Pre-Health, USC Medical School Application Guidelines https://www.furman.edu/pre-professional-advising/pre-health/program-overview/usc-medical-school-application-guidelines/ ; ProspectiveDoctor, Medical School Early Assurance Programs List https://www.prospectivedoctor.com/medical-school-early-assurance-program/?__hsfp=2888266827&__hssc=192562165.1.1745850957096&__hstc=192562165.9506b47ebd145429697984964075ccab.1745850957097.1745850957097.1745850957097.1&_gl=1*167n35v*_gcl_au*MTAxOTI4NDExLjE3MzIyMTQ2NzAuMjIyODc2MTI1LjE3MzYzNjU2MjIuMTczNjM2NjMzNg..*_ga*Njg1NTQ4MTU4LjE3MzIyMTQ2NzA.*_ga_ZJ4Q2GL0RL*MTczNjM2NTYyMS4xMi4xLjE3MzYzNjY2NDcuMzMuMC4zNTEwNTk3OTM."
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No ACT floor published \u2014 EAP entry is in the junior year from the college record at a partner institution; all SOMG MD applicants, including EAP applicants, must take the MCAT.",
+    "source": "Furman University Pre-Health, USC Medical School Application Guidelines https://www.furman.edu/pre-professional-advising/pre-health/program-overview/usc-medical-school-application-guidelines/ ; ProspectiveDoctor, Medical School Early Assurance Programs List https://www.prospectivedoctor.com/medical-school-early-assurance-program/?__hsfp=2888266827&__hssc=192562165.1.1745850957096&__hstc=192562165.9506b47ebd145429697984964075ccab.1745850957097.1745850957097.1745850957097.1&_gl=1*167n35v*_gcl_au*MTAxOTI4NDExLjE3MzIyMTQ2NzAuMjIyODc2MTI1LjE3MzYzNjU2MjIuMTczNjM2NjMzNg..*_ga*Njg1NTQ4MTU4LjE3MzIyMTQ2NzA.*_ga_ZJ4Q2GL0RL*MTczNjM2NTYyMS4xMi4xLjE3MzYzNjY2NDcuMzMuMC4zNTEwNTk3OTM."
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Route-specific application minimums (by end of fall semester of junior year): University of South Carolina Columbia route \u2014 minimum institutional GPA 3.75 and minimum prerequisite-course GPA 3.75, any major, after completing four semesters at the Columbia campus. Furman University route \u2014 minimum overall GPA 3.60 and minimum Early Acceptance prerequisite-course GPA 3.60, after completing four semesters (rising-junior status) at Furman.",
+    "source": "ProspectiveDoctor, Medical School Early Assurance Programs List (UofSC Greenville EAP eligibility) https://www.prospectivedoctor.com/medical-school-early-assurance-program/?__hsfp=2888266827&__hssc=192562165.1.1745850957096&__hstc=192562165.9506b47ebd145429697984964075ccab.1745850957097.1745850957097.1745850957097.1&_gl=1*167n35v*_gcl_au*MTAxOTI4NDExLjE3MzIyMTQ2NzAuMjIyODc2MTI1LjE3MzYzNjU2MjIuMTczNjM2NjMzNg..*_ga*Njg1NTQ4MTU4LjE3MzIyMTQ2NzA.*_ga_ZJ4Q2GL0RL*MTczNjM2NTYyMS4xMi4xLjE3MzYzNjY2NDcuMzMuMC4zNTEwNTk3OTM. ; Furman University Pre-Health, USC Medical School Application Guidelines https://www.furman.edu/pre-professional-advising/pre-health/program-overview/usc-medical-school-application-guidelines/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate-phase fees vary by partner. Anchor partner University of South Carolina Columbia, AY 2026-2027: tuition $12,288/year for South Carolina residents and $38,098/year for nonresidents, plus a $400/year technology fee (and a weighted-average program fee of $1,580/year). Furman University (private) and Clemson University charge their own published rates.",
+    "source": "University of South Carolina, Tuition & Scholarships (2026-2027 estimated cost) https://sc.edu/about/offices_and_divisions/undergraduate_admissions/tuition_scholarships/index.php ; University of South Carolina Bursar's Office, 2026-2027 Academic Fee Schedule https://sc.edu/about/offices_and_divisions/bursar/my_bill/fee_payment_faqs/"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No acceptance rate published (seats-only figures recorded as such): SOMG accepts up to 5 Furman juniors per year under the Furman agreement and up to 5 Clemson students per year under the Clemson early assurance arrangement, with admission offers made in the spring of junior year. No applicant counts are published for any partner route.",
+    "source": "Furman University / USC School of Medicine Greenville agreement announcement https://www.furman.edu/pre-professional-advising/pre-health/program-overview/usc-medical-school-partnership/ ; University of South Carolina School of Medicine Greenville news, Clemson early assurance (Nov 1, 2017) https://sc.edu/study/colleges_schools/medicine_greenville/news/2017/clemson.php"
+   },
+   "notes": "DISTINCT SCHOOL: this is the Greenville school (Greenville, SC, at Prisma Health-Upstate), NOT the University of South Carolina School of Medicine Columbia already in this dataset. VERIFICATION STATUS \u2014 READ BEFORE USE: SOMG is listed by the AAMC among medical schools that accepted Early Assurance applicants in the 2024 AMCAS cycle, and partner-side official pages document the route (Furman: up to 5 juniors/year, 3.60 GPA minimums, plus a separate Furman\u2013SOMG Direct Entry Program for entering Furman freshmen requiring a maintained 3.5 GPA; Clemson: early assurance from 2017, up to 5 students/year, offers in junior spring, with a Clemson EAP review committee documented from 2016; USC Columbia: junior-year route with 3.75 GPA minimums in secondary compilations of the program). HOWEVER, SOMG's own current admissions web pages (application timeline and step-by-step pages, checked Nov 2026) describe only Early Decision and Regular MD and publish no EAP page, partner list, or current-cycle EAP deadlines, and Furman's current pre-health site no longer displays its EAP guidelines text. The program is therefore recorded as existing on AAMC + partner evidence with this flag; families must confirm current availability, partners, and deadlines with SOMG admissions (admissions@greenvillemed.sc.edu) and their home pre-health adviser before relying on it. Do not confuse with SOMG's PreMed Partners Pathway (P3, founded 2021; partners Benedict, Claflin, SC State, USC Aiken, USC Beaufort, USC Union, USC Upstate), which is a support/mentoring pathway, not an assured-seat program. Binding: secondary compilations list the Greenville EAP as binding, and the MCAT is required."
+  },
+  {
+   "university": "East Tennessee State University James H. Quillen College of Medicine",
+   "college_department": "Quillen Honors Scholars Program (Honors and Quillen Partnership Program / Early Assurance) - ETSU Honors College (undergraduate, Johnson City) in partnership with the Quillen College of Medicine",
+   "state": "TN",
+   "city": "Johnson City",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "1230 SAT - the published SAT equivalent paired with the program's minimum ACT score of 26 in ETSU's Undergraduate Catalog statement of Quillen Honors Scholars qualifications (minimum high school GPA 3.5 and ACT 26 / 1230 SAT).",
+    "source": "East Tennessee State University Undergraduate Catalog 2025-2026, The Honors College (Quillen Honors Scholars) https://catalog.etsu.edu/preview_entity.php?catoid=61&ent_oid=1539"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "26 minimum composite ACT for consideration (published qualification, with minimum high school GPA of 3.5).",
+    "source": "East Tennessee State University Undergraduate Catalog 2025-2026, The Honors College (Quillen Honors Scholars) https://catalog.etsu.edu/preview_entity.php?catoid=61&ent_oid=1539"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Application minimum: high school GPA of 3.5 required for consideration. No separate undergraduate continuation GPA is published on the Quillen Honors Scholars program page.",
+    "source": "East Tennessee State University Undergraduate Catalog 2025-2026, The Honors College (Quillen Honors Scholars) https://catalog.etsu.edu/preview_entity.php?catoid=61&ent_oid=1539 ; ETSU Honors College, Quillen Honors Scholars Program https://www.etsu.edu/honors/quillen-honors-scholars/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at East Tennessee State University, AY 2025-2026: in-state tuition and mandatory fees $10,994/year (tuition $8,802 + mandatory fees $2,192, per ETSU Board of Trustees finance documents). Out-of-state tuition and fees were $13,726/year in AY 2024-2025 (IPEDS-reported figure compiled by CollegeTuitionCompare).",
+    "source": "East Tennessee State University Board of Trustees, Finance and Administration Committee Agenda, Mar 31, 2026 (FY26 tuition and mandatory fees table) https://etsu.edu/trustees/documents/finance/finance-and-administration-committe-agenda-03-31-26.pdf ; CollegeTuitionCompare, ETSU Tuition & Fees (IPEDS data) https://www.collegetuitioncompare.com/edu/220075/east-tennessee-state-university/tuition/"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No acceptance-rate percentage or applicant count published. Seats-only: no more than 10 entering first-year students are selected for the Quillen Honors Scholars cohort each year, of whom five scholars per cohort secure a guaranteed spot in the Quillen College of Medicine (the other cohort members receive the same funding and enrichment but no guaranteed seat).",
+    "source": "East Tennessee State University Honors College, Quillen Honors Scholars Program https://www.etsu.edu/honors/quillen-honors-scholars/"
+   },
+   "notes": "College-entry early assurance: students apply as incoming first-year students at ETSU (separate Honors College application; application deadline December 1 for the following fall; Fall 2027 applications open on the program page). Five scholars in each cohort secure a guaranteed spot in the Quillen College of Medicine immediately after graduation with the bachelor's degree; selected Early Assurance matriculants can bypass some traditional requirements such as the MCAT and interviewing at multiple schools. ETSU states expressly that this is NOT an accelerated or fast-track program: undergraduate and medical programs are completed sequentially and separately (4+4 = 8 years; bachelor's required). The program provides a $5,000/year scholarship (up to four years, stackable) plus funded required study abroad, summer enrichment and research. Whether a Tennessee-residency preference applies to the guaranteed seats is not stated on the program's official pages, so in_state_preference is needs_verification (published cohort hometowns are predominantly Tennessee, with some North Carolina)."
+  },
+  {
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "source": "Tennessee State University, Estimated Cost of Attendance https://www.tnstate.edu/admissions/financial-aid/cost/",
+    "status": "verified",
+    "value": "Undergraduate phase at Tennessee State University, 2026-2027 estimated cost of attendance table: tuition and fees $9,568 in-state / $24,264 out-of-state per year"
+   },
+   "bs_required": true,
+   "city": "Nashville",
+   "college_department": "Dr. Levi Watkins, Jr. Medical Accelerated Pathway Program \u2014 Tennessee State University College of Life and Physical Sciences (3-year B.S. in biology or chemistry at TSU) + 4-year MD at Belmont",
+   "expected_gpa": {
+    "source": "Tennessee State University Watkins Institute application materials via TSU https://www.tnstate.edu/watkins/apply/ and Belmont University / TSU launch announcement https://tnstatenewsroom.com/tsu-belmont-launch-accelerated-medical-school-pathway-program/",
+    "status": "verified",
+    "value": "Application minimum: high school overall unweighted cumulative GPA at least 3.5 on a 4.0 scale. Continuation: students must meet the criteria established by the Belmont medical school admissions committee by January of their final year at TSU to receive conditional acceptance; the specific Belmont criteria are not published on the pages reviewed"
+   },
+   "floor_act": {
+    "source": "Tennessee State University, Dr. Levi Watkins, Jr. Institute \u2014 Apply https://www.tnstate.edu/watkins/apply/",
+    "status": "verified",
+    "value": "Published minimum ACT 28 for entry to the Dr. Levi Watkins, Jr. Institute Accelerated Pathway Program"
+   },
+   "floor_sat": {
+    "source": "Tennessee State University, Dr. Levi Watkins, Jr. Institute \u2014 Apply https://www.tnstate.edu/watkins/apply/",
+    "status": "verified",
+    "value": "Published minimum SAT 1310 for entry to the Dr. Levi Watkins, Jr. Institute Accelerated Pathway Program (first-time freshman entry at TSU)"
+   },
+   "in_state_preference": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "Seven-year combined pathway announced 2025: TSU students complete the B.S. in three years, and 'successful students will receive conditional acceptance to Belmont's medical program' on meeting the Frist College of Medicine admissions committee criteria by January of the final TSU year (Belmont/TSU official announcements; Belmont's own Pathway Programs page lists the program). Includes a week-long Frist College familiarization program, clinical shadowing, research and structured MCAT preparation. NOTE: Belmont's separate HEALs program for Belmont's own undergraduates is NOT included \u2014 its current official HEALs page offers only guaranteed interviews, not a seat (see batch-f-notes.md).",
+   "program_duration_years": "7",
+   "program_status": "live",
+   "state": "TN",
+   "university": "Thomas F. Frist, Jr. College of Medicine at Belmont University"
+  },
+  {
+   "university": "Meharry Medical College School of Medicine",
+   "college_department": "Medical School Early Acceptance Program (MSEAP) \u2014 Middle Tennessee State University (undergraduate phase at Middle Tennessee State University, MTSU) with Meharry Medical College School of Medicine",
+   "state": "Tennessee",
+   "city": "Nashville",
+   "program_duration_years": "7",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Tennessee residents only: the program is restricted to Tennessee residents and to incoming first-year students at MTSU.",
+    "source": "Middle Tennessee State University, MSEAP Admissions Application \u2014 https://cbas.mtsu.edu/meharry-app/"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "Minimum 1300 SAT, published by the MTSU-Meharry MSEAP program as the SAT equivalent of its 28 ACT minimum; the MTSU application page itself states the requirement as a minimum Composite ACT of 28 'or equivalent SAT score' without printing the SAT number.",
+    "source": "Middle Tennessee State University, MSEAP Admissions Application \u2014 https://cbas.mtsu.edu/meharry-app/ ; MTSU & Meharry Medical College MSEAP official program Instagram, 'All About MSEAP' (Feb 2026) \u2014 https://www.instagram.com/p/DUq9VREki-F/"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "Published minimum: Composite ACT score of 28.",
+    "source": "Middle Tennessee State University, MSEAP Admissions Application \u2014 https://cbas.mtsu.edu/meharry-app/"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Application minimum: high school GPA of 3.5 on a 4.0 scale (calculated with additional quality points for AP/honors courses under the Tennessee Uniform Grading Policy). Program/degree requirement: the MSEAP B.S. requires a 3.5 GPA across the 120-semester-hour degree (minimum 90 hours on the MTSU transcript plus completion of the professional program), and conditional acceptance to Meharry is pending continued successful completion of the program's stated benchmarks.",
+    "source": "Middle Tennessee State University, MSEAP Admissions Application \u2014 https://cbas.mtsu.edu/meharry-app/ ; MTSU MSEAP Upper Division Form \u2014 https://cbas-advising.mtsu.edu/wp-content/uploads/sites/61/2024/07/MSEAP2021.pdf"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase, 2025-26: tuition $8,814 in-state ($4,407 per semester at 15 hours), plus $2,257 mandatory fees ($1,128.50 per semester); tuition & fees $33,428 out-of-state (MTSU Fact Book figure; the program itself is Tennessee-residents only, so the in-state rate is the operative one).",
+    "source": "Middle Tennessee State University Board of Trustees, 2026-27 Undergraduate Tuition and Fee Increase Proposal (2025-26 rates) \u2014 https://www.mtsu.edu/bot/tuition-proposal/ ; MTSU Fact Book 2025-26 \u2014 https://iepr.mtsu.edu/wp-content/uploads/sites/23/2026/02/Template-Factbook_2025_26.pdf"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No acceptance rate published. Seats figure published: up to 10 students may be selected to participate in the program each year, contingent upon funding.",
+    "source": "Middle Tennessee State University, MSEAP Admissions Application \u2014 https://cbas.mtsu.edu/meharry-app/"
+   },
+   "notes": "High-school direct entry, Tennessee residents only, for incoming MTSU freshmen (current application is for Fall 2027 entry; MTSU's published deadline pattern is December 1). Accelerated 7-year structure: 3 years of a prescribed undergraduate premedical curriculum at MTSU (Murfreesboro) + 4 years of medical school at Meharry (Nashville). Students receive conditional acceptance to Meharry's School of Medicine on matriculation into MSEAP, pending stated benchmarks: a mandatory two-week Bridge Program the summer before freshman year (split between MTSU and Meharry, free to students), a six-week summer academic and clinical enrichment program at Meharry each summer after the first MTSU year, an intense formal MCAT review with the MCAT taken and scores released to Meharry before matriculation (the MTSU page publishes no numeric MCAT minimum), and AMCAS plus Meharry applications. On the bachelor's degree: the MTSU catalog states the program lets students complete both a B.S. from MTSU and the M.D. from Meharry in seven years, and the MSEAP upper-division form defines the 120-hour B.S. as a minimum of 90 hours on the MTSU transcript plus completion of the professional program \u2014 i.e., students enter Meharry after three years and the B.S. is completed in conjunction with the professional program, so the degree is required and conferred during the MD phase (bs_required true). MISSION AND SERVICE COMMITMENT \u2014 counselors must flag this: the program exists to produce primary care physicians for rural and medically underserved Tennessee, and MTSU's own news reporting states participants owe a primary care residency in a rural/underserved area of Tennessee plus a post-residency service commitment (reported variously as two to three years; confirm the current obligation in the program agreement before applying). Funding: MTSU News reports selected students receive full tuition and fees paid by the program at both MTSU and Meharry, but the application page cautions that the up-to-10 annual seats are contingent upon funding, so verify funding for the entering year."
+  },
+  {
+   "university": "Texas A&M University Naresh K. Vashisht College of Medicine",
+   "college_department": "Engineering to EnMed (E2EnMed) Early Assurance Program \u2014 undergraduate engineering degree at Texas A&M University College of Engineering (College Station) with the EnMed program (School of Engineering Medicine, Houston) of the Texas A&M University Naresh K. Vashisht College of Medicine",
+   "state": "Texas",
+   "city": "Bryan",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Texas preference (secondary source): the high-school route is limited to National Merit Scholar semifinalists/finalists admitted to the Texas A&M College of Engineering who are U.S. citizens or permanent residents, and Texas applicants receive preference. Texas A&M's own pages confirm the National Merit and College of Engineering restrictions but do not themselves state the Texas preference, which is reported by the named secondary compilation.",
+    "source": "Bridge2MD, Texas A&M University BS/MD: E2EnMed Early Assurance Program (secondary source) https://bridge2md.com/texas-a-m-university-college-of-engineer-bs-md-program/ ; corroborated on Texas A&M University Naresh K. Vashisht College of Medicine, Early Assurance Pathway Programs https://medicine.tamu.edu/admissions/early-assurance/index.html"
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "No high-school GPA floor is published on the official E2EnMed pages reviewed. Continuation requirements (secondary compilation of the program's published benchmarks): maintain a 3.75 cumulative institutional GPA, a 3.5 BCPM GPA, and a 3.5 GPA in engineering courses counted toward the major, earn a B or better in all medical school prerequisite coursework, and complete the engineering degree within 8 long semesters; an MCAT at or above the 80th percentile overall is also required to progress (the Brown Foundation, EnMed's named scholarship partner, states a 90th-percentile MCAT and 3.75 overall GPA for its Brown Scholar E2EnMed students \u2014 confirm the current threshold with the program).",
+    "source": "Bridge2MD, Texas A&M University BS/MD: E2EnMed Early Assurance Program (secondary source) https://bridge2md.com/texas-a-m-university-college-of-engineer-bs-md-program/ ; Craig & Galen Brown Foundation, EnMed https://brownfound.org/enmed/"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at Texas A&M University (College Station), AY 2025-2026: tuition and fees $13,154/year for Texas residents and $39,974/year for out-of-state students (U.S. Department of Education College Scorecard figures as compiled by the named secondary source; Texas A&M publishes rates through a tuition calculator rather than a static table, and resident undergraduate tuition and academic fees are frozen through AY 2026-2027 per the Texas A&M University System). Engineering students may pay additional college/program fees.",
+    "source": "CollegePlain, Texas A&M Tuition 2025-26 (secondary compilation of U.S. Department of Education College Scorecard data) https://collegeplain.com/texas-a-and-m/tuition"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "Naming: the medical school's current official name is the Texas A&M University Naresh K. Vashisht College of Medicine (used on its own early-assurance page); it was formerly the Texas A&M University College of Medicine. Structure: this is an early-assurance pathway into EnMed, not a conventional BS/MD. Students complete a full undergraduate engineering degree at Texas A&M in College Station (in the College of Engineering Honors environment), then transition to EnMed in Houston (Texas Medical Center, with Houston Methodist Hospital), where they earn both the MD and a Master of Engineering in four years \u2014 eight years total. City/state in this record are the medical school's home (Bryan, Texas); the EnMed medical phase itself is delivered in Houston. Two entry points: (1) high-school seniors who are National Merit Scholar semifinalists/finalists planning to enroll in the College of Engineering \u2013 College Station, and (2) current Texas A&M College of Engineering sophomores; transfer students are not eligible. Important counselor caution: Texas A&M's own EnMed page states that students who complete all program requirements are 'guaranteed for interview' for EnMed \u2014 final EnMed admission still requires the interview and a College of Medicine admissions offer, so this is conditional early assurance, not an unconditional guaranteed seat. No official SAT/ACT floor could be verified (the operative high-school screen is National Merit semifinalist/finalist status, which implies very high PSAT/SAT performance, but no numeric SAT/ACT minimum is published on the official pages reviewed), and no program-wide acceptance rate or cohort size is published officially (the Brown Foundation states up to 15 of its Brown Scholar E2EnMed candidates may matriculate to EnMed each year, which is a partner-specific figure, not a published total cohort size), so those fields are needs_verification."
+  },
+  {
+   "university": "Texas Tech University Health Sciences Center School of Medicine",
+   "college_department": "Undergraduate to Medical School Initiative (UMSI) \u2014 undergraduate study at Texas Tech University Honors College (Lubbock) with the Texas Tech University Health Sciences Center School of Medicine",
+   "state": "Texas",
+   "city": "Lubbock",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Restricted to Texas residents only: primary qualifications on the official program page are Texas residency and U.S. citizenship or permanent residency; transfer students are ineligible (incoming freshmen only).",
+    "source": "Texas Tech University Health Sciences Center School of Medicine, Undergraduate to Medical School Initiative https://www.ttuhsc.edu/programs/undergraduate-medical-school-initiative"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "1450 minimum SAT (math and critical reading sections only; scores must be from a single test date per the Honors College program page) \u2014 published minimum on the current TTUHSC program page (updated October 2026). Note: older TTUHSC/Honors materials listed 1360; the current page's 1450 governs.",
+    "source": "Texas Tech University Health Sciences Center School of Medicine, Undergraduate to Medical School Initiative https://www.ttuhsc.edu/programs/undergraduate-medical-school-initiative"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "33 minimum ACT \u2014 published minimum on the current TTUHSC program page (updated October 2026). Note: older TTUHSC/Honors materials listed 30; the current page's 33 governs.",
+    "source": "Texas Tech University Health Sciences Center School of Medicine, Undergraduate to Medical School Initiative https://www.ttuhsc.edu/programs/undergraduate-medical-school-initiative"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "No high-school GPA minimum is published on the current program page. Continuation requirements: maintain a 3.85 overall undergraduate GPA and a 3.8 science GPA, earn a grade of B or higher in all graded prerequisite courses, remain in good standing in the Honors College, and complete 300 hours of health-care/volunteer/service activities per year.",
+    "source": "Texas Tech University Health Sciences Center School of Medicine, Undergraduate to Medical School Initiative https://www.ttuhsc.edu/programs/undergraduate-medical-school-initiative"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at Texas Tech University, AY 2025-2026 per the university's Common Data Set: tuition and fees $11,852/year for Texas residents and $24,451/year for out-of-state students. (UMSI itself is Texas-resident only, so the in-state figure is the operative one for program students.)",
+    "source": "Texas Tech University Common Data Set 2025-2026 https://www.depts.ttu.edu/irim/CommonDataSets/TTU_CDS_2025-2026-10-2-26.pdf?v=previous"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "High-school direct entry for Texas-resident incoming freshmen only. Joint program of the Texas Tech University Honors College and TTUHSC School of Medicine: students must be admitted to both TTU and the Honors College, spend four years as undergraduates at TTU in Lubbock, complete Honors College requirements (a condition of matriculation), and complete a bachelor's degree before entering the School of Medicine \u2014 8 years total, explicitly NOT an accelerated program. The candidate brief described partner undergraduate institutions in Texas; the current official pages show a single undergraduate partner (Texas Tech University itself, through its Honors College), and no other partner institutions are listed, so the record reflects that. Standout feature and risk: the MCAT is WAIVED for UMSI students, but any participant who takes the MCAT for any reason must notify the School of Medicine and withdraw from UMSI, losing the guaranteed seat. Application window October 1\u2013December 1, interviews February\u2013March, decisions by mid-April; UMSI students later apply through TMDSAS the year before matriculation. No program-specific acceptance rate or seat count is published, so acceptance_rate is needs_verification."
+  },
+  {
+   "university": "The University of Texas Rio Grande Valley School of Medicine",
+   "college_department": "Vaqueros MD Early Assurance Program \u2014 undergraduate study at The University of Texas Rio Grande Valley (through the Honors College, any major) with The University of Texas Rio Grande Valley School of Medicine",
+   "state": "Texas",
+   "city": "Edinburg",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Restricted to South Texas residents: applicants must attend and graduate from a South Texas high school (or graduate from an online/home/boarding school while residing in the South Texas Region) \u2014 the region is defined as 13 counties: Webb, Zapata, Starr, Hidalgo, Cameron, Willacy, Kenedy, Brooks, Jim Hogg, Kleberg, San Patricio, Aransas, and Nueces. Students must enter UTRGV as incoming first-year students.",
+    "source": "The University of Texas Rio Grande Valley School of Medicine, Vaqueros MD Early Assurance Program https://www.utrgv.edu/som/admissions/som-programs/vaqueros-md/index.htm"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No numeric SAT floor is published: the official requirement is a score at the 90th percentile or above in one sitting on the SAT (math & critical reading). Recorded as the program publishes it; do not convert the percentile to a score without a test-year concordance.",
+    "source": "The University of Texas Rio Grande Valley School of Medicine, Vaqueros MD Early Assurance Program https://www.utrgv.edu/som/admissions/som-programs/vaqueros-md/index.htm"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No numeric ACT floor is published: the official requirement is a score at the 90th percentile or above in one sitting on the ACT (including the science section). Recorded as the program publishes it; do not convert the percentile to a score without a test-year concordance.",
+    "source": "The University of Texas Rio Grande Valley School of Medicine, Vaqueros MD Early Assurance Program https://www.utrgv.edu/som/admissions/som-programs/vaqueros-md/index.htm"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Application minimums (high school): minimum 3.8 GPA on a 4.0 scale, a 3.75 or higher cumulative GPA in science courses, and rank in the top 5% of the graduating class. Matriculation requirements for the School of Medicine entering year (2026-2027 cycle figures): overall GPA minimum 3.2, science GPA minimum 3.5, all grades at or above C, and an MCAT score at or above the 60th percentile.",
+    "source": "The University of Texas Rio Grande Valley School of Medicine, Vaqueros MD Early Assurance Program https://www.utrgv.edu/som/admissions/som-programs/vaqueros-md/index.htm"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate phase at UTRGV, Fall 2026 / Spring 2027 rates from the university's official tuition estimator (tuition and mandatory fees, full-time): Texas resident rate is capped at $5,411.60 per semester from 12 credit hours upward, i.e. $10,823.20/year for two semesters. Non-resident full-time rate is $10,547.60 per semester at 12 hours ($21,095.20/year), rising per additional hour (e.g. $11,831.60 per semester at 15 hours) because the non-resident statutory component is charged per hour. Vaqueros MD students are South Texas residents, so the resident figure is the operative one.",
+    "source": "The University of Texas Rio Grande Valley, Tuition Estimator / Tuition and Mandatory Fees https://www.utrgv.edu/ucentral/paying-for-college/tuition-fees/tuition-estimator/index.htm"
+   },
+   "acceptance_rate": {
+    "status": "verified",
+    "value": "No percentage rate published. Seat figure from the university's official program announcement: up to five candidates are chosen per cycle through a competitive selection process; the inaugural cohort (2020) had five students. The current program page describes only 'a limited number' of high-achieving students, so treat five as the historically published cohort size, not a current guaranteed seat count.",
+    "source": "The University of Texas Rio Grande Valley, UTRGV School of Medicine announces Vaqueros MD https://www.UTRGV.edu/newsroom/2019/10/21-utrgv-honors-college-school-of-medicine-announce-vaqueros-md-early-assurance-pre-med-program.htm"
+   },
+   "notes": "High-school entry (seniors, and juniors with advanced standing) early-assurance program run with the UTRGV Honors College: accepted students enroll in the Honors College in any major, complete their undergraduate degree at UTRGV, and receive conditional admission to the School of Medicine entering class upon graduation if matriculation requirements are met \u2014 8 years total (e.g., Fall 2026 entrants target the SOM Entering Class of 2030). Application period October 1\u2013March 1, interviews in spring, decisions in June. Students must remain Honors College scholars through graduation and later apply through TMDSAS by the program's deadlines. Mission fit matters: the program exists to grow physicians for the Rio Grande Valley/South Texas, and its eligibility is hard-restricted to the 13-county region \u2014 students outside it have no route in. UTRGV notes students with verified financial need may qualify for the UTRGV Tuition Advantage (tuition and mandatory fees covered for families with AGI of $125,000 or less)."
+  },
+  {
+   "university": "Eastern Virginia Medical School",
+   "college_department": "Early Assurance Program (EAP) in Medicine \u2014 Macon & Joan Brock Virginia Health Sciences Eastern Virginia Medical School at Old Dominion University, with partner undergraduate institutions including Old Dominion University, Hampton University, Norfolk State University, Christopher Newport University, Hampden-Sydney College, Randolph-Macon University, Virginia Wesleyan University, Virginia State University, William & Mary, and Virginia Military Institute",
+   "state": "Virginia",
+   "city": "Norfolk",
+   "program_duration_years": "8",
+   "program_status": "live",
+   "bs_required": true,
+   "in_state_preference": {
+    "status": "verified",
+    "value": "Preference for Virginia residents, especially Hampton Roads: EVMS states that as a medical school dedicated to the healthcare needs of Eastern Virginia it 'shows a preference for applicants from the Commonwealth of Virginia, especially legal residents of Hampton Roads'; out-of-state applicants with strong credentials are also encouraged. EAP applicants must in all cases be U.S. citizens or permanent residents enrolled at a partner institution.",
+    "source": "Old Dominion University, EVMS at ODU Admissions https://www.odu.edu/eastern-virginia-medical-school/admissions-criteria ; Old Dominion University, Early Assurance Program https://www.odu.edu/eastern-virginia-medical-school/early-assurance-program"
+   },
+   "floor_sat": {
+    "status": "verified",
+    "value": "No SAT floor \u2014 EAP entry is from the college record (application in sophomore year); the official EAP eligibility list contains no SAT requirement. The MCAT is taken at the end of junior year.",
+    "source": "Old Dominion University, Early Assurance Program https://www.odu.edu/eastern-virginia-medical-school/early-assurance-program"
+   },
+   "floor_act": {
+    "status": "verified",
+    "value": "No ACT floor \u2014 EAP entry is from the college record (application in sophomore year); the official EAP eligibility list contains no ACT requirement. The MCAT is taken at the end of junior year.",
+    "source": "Old Dominion University, Early Assurance Program https://www.odu.edu/eastern-virginia-medical-school/early-assurance-program"
+   },
+   "expected_gpa": {
+    "status": "verified",
+    "value": "Application and continuation minimum: overall (cumulative) GPA of 3.5 or better (on a 4.0 scale) with consistent academic performance \u2014 required both to apply to the EAP and to maintain eligibility through graduation.",
+    "source": "Old Dominion University, Early Assurance Program https://www.odu.edu/eastern-virginia-medical-school/early-assurance-program"
+   },
+   "annual_fees": {
+    "status": "verified",
+    "value": "Undergraduate-phase fees vary by partner institution. Anchor partner Old Dominion University (Norfolk campus), tuition and fees per academic year based on 30 credit hours: $13,656 in-state / $35,376 out-of-state (ODU Current Student Costs; ODU's 2025-2026 rate schedule is $268/credit in-state and $953.50/credit out-of-state plus a $154/credit mandatory comprehensive fee). Students at Hampton, Norfolk State, and the other partners pay their own institution's rates.",
+    "source": "Old Dominion University, Current Student Costs https://www.odu.edu/financial-aid/costs ; Old Dominion University, 2025-2026 Tuition Rates https://www.odu.edu/tuition/rates/archived/2025-2026-tuition-rates"
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "MERGER: Effective July 1, 2024, Eastern Virginia Medical School integrated into Old Dominion University as part of the Macon & Joan Brock Virginia Health Sciences at Old Dominion University; the MD program, campus (Norfolk), and EAP continued without pause, with pages and contacts moved to odu.edu. CURRENT ROUTE: the multi-partner Early Assurance Program is live on ODU's official site \u2014 partner-institution advisers select eligible students in November, applications are completed by March 30 of sophomore year, interviews with the MD admissions committee are in May, the MCAT is taken by the summer after junior year, and a bachelor's degree must be earned before matriculation; ODU's catalog also describes the ODU-specific route as the 'Old Dominion University/Eastern Virginia Medical School Early Assurance Program in Medicine' guaranteeing admission on successful completion. HAMPTON HISTORY: the old Hampton University\u2013EVMS joint BS/MD program (high-school entry) no longer exists as such; Hampton is now (a) an EAP partner institution and (b) one of the two HBCUs (with Norfolk State) in the Dr. L.D. Britt Premedical Scholars Program, a freshman-year early-identification/longitudinal mentoring cohort at Brock Virginia Health Sciences that feeds the EAP/BS-MD pathway \u2014 13 Britt scholars had been accepted into the EVMS Early Assurance/BS-MD pathway as of the program's 2025-2026 reporting. VMI separately reports up to 15 cadets may apply for EAP in the spring of their junior (3rd class) year. No EAP-wide applicant, seat, or acceptance-rate figure is published, so acceptance_rate is needs_verification."
+  },
+  {
+   "university": "Marshall University Joan C. Edwards School of Medicine",
+   "college_department": "Accelerated BS/MD Program \u2014 undergraduate study at Marshall University with the Marshall University Joan C. Edwards School of Medicine (PROGRAM SUNSET \u2014 see notes)",
+   "state": "West Virginia",
+   "city": "Huntington",
+   "program_duration_years": "7",
+   "program_status": "discontinued",
+   "bs_required": false,
+   "in_state_preference": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_sat": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "floor_act": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "expected_gpa": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "annual_fees": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "acceptance_rate": {
+    "status": "needs_verification",
+    "value": "",
+    "source": ""
+   },
+   "notes": "DISCONTINUED / SUNSET \u2014 DO NOT PRESENT AS A LIVE OPTION. The School of Medicine's own current program page states: 'After careful consideration and review, we have decided to sunset this program. The final cohort was selected in early 2025.' No new applications are being accepted. Per the batch instructions for discontinued programs, all six sourced stats fields are left needs_verification rather than republishing historical figures as current. Historical structure (for the record only, from the program's 2022 policy document and School of Medicine announcements): an accelerated seven-year program for West Virginia-resident high school students \u2014 three years of undergraduate study in biological sciences at Marshall University, then guaranteed admission to the Joan C. Edwards School of Medicine on successful completion, with the bachelor's degree awarded after successful completion of the first year of medical school (hence bs_required=false: students entered the MD phase without a completed BS), no MCAT required, and a tuition waiver for the medical school portion. Historical entry thresholds were a minimum ACT composite of 30 (or equivalent SAT) with an ACT math score of 27 (or SAT equivalent) and a cumulative high school GPA of 3.75, with continuation requiring a minimum overall undergraduate GPA of 3.5 and at least 26 credit hours per academic year. The university directs prospective students to its pre-medical tracks, summer outreach programs, and the traditional MD program instead."
+  }
+ ]
+}

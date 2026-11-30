@@ -1,7 +1,7 @@
 {
   "name": "premedpilot",
   "displayName": "PremedPilot",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "BS/MD and pre-med pathway copilot for high school students \u2014 initial direction, not a replacement for a school counselor: persona-based matching against bundled program datasets, calibrated five-level classifications, and a collated recommendations CSV to review with a counselor or guardian.",
   "author": {
     "name": "Vinuraj Devaraj"

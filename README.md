@@ -67,7 +67,8 @@ Questions about how it works, what the classifications mean, or how current the 
         ├── SKILL.md                          # the skill (all hosts)
         ├── FAQ.md                            # usage help, also presented on PremedPilot --help
         └── references/
-            ├── dataset_bsmd_programs.json    # BS/MD programs (78 in this snapshot)
+            ├── dataset_bsmd_programs.json    # BS/MD programs, part 1 (39 of 78; split for the 256 KiB directory inspection limit)
+            ├── dataset_bsmd_programs_part2.json  # BS/MD programs, part 2 (39 of 78)
             ├── dataset_premed_pathways.json  # pre-med pathways (25 in this snapshot)
             ├── knowledge-manifest.json       # published dataset versions and SHA-256 hashes
             └── agent-instructions.md         # original three-agent instructions, verbatim

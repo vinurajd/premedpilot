@@ -99,3 +99,50 @@ outputs are correctly formed, and no identifying detail is recorded.
 They do not validate admissions outcomes, and the bundled datasets are a
 snapshot from one admissions cycle (see `last_built` in each dataset) —
 figures must be verified with each program, as the skill itself directs.
+
+
+## 6. Version 1.2.0 — dataset split (30 November 2026)
+
+Version 1.1.0 was submitted through the directory portal on 30 November 2026. The
+portal's automatic validator refused it: the single BS/MD dataset file
+(316 KB) exceeds the 256 KiB per-file inspection limit, and for a new version
+that finding is blocking — it cannot be left for a human reviewer. (Version
+1.0.0 remains in review under the original content-policy hold.)
+
+Fix applied in 1.2.0: the BS/MD dataset is split at a program boundary into
+two files, each carrying the dataset's header metadata and a "part" note:
+
+- `dataset_bsmd_programs.json` — 138,003 bytes, 39 programs (part 1 of 2)
+- `dataset_bsmd_programs_part2.json` — 174,490 bytes, 39 programs (part 2 of 2)
+
+SKILL.md instructs reading both files together as one dataset, and the
+knowledge manifest lists all three dataset files with their SHA-256 hashes.
+Every file in the package is now under the 256 KiB limit (largest: 174,490
+bytes). Content integrity was verified mechanically: the two parts recombine
+to exactly the original 78 program records, deep-equal and in the original
+order — no program data was added, removed, or altered.
+
+### Static suite, v1.2.0 (30 November 2026) — 10/10 passed
+
+plugin.json valid with version 1.2.0; no code or script files anywhere in the
+package; every file under 262,144 bytes; all three dataset files schema-valid
+with `program_status` complete on every program; the two BS/MD parts combine
+to 78 programs; knowledge-manifest SHA-256 hashes match all three dataset
+files; SKILL.md documents the two-file dataset; the copilot disclosure section
+and the banded scale definitions are present.
+
+### Functional self-test run 3 (v1.2.0, split dataset)
+
+Same synthetic persona and procedure as runs 1-2, executed against the split
+dataset. The runner confirmed it read both BS/MD files and worked from the
+combined 78 programs, and cross-checked every selected program's fields
+against the pre-split data (zero differences).
+
+Results match run 2 exactly: CSV 50 rows (25 BS/MD + 25 pathways) in the
+16-column format; classification distribution Most Likely 1, High
+Probability 5, Somewhat Probable 16, Low Probability 21, No Chance At All 7;
+zero uses of "Guaranteed" as a classification; both disclosures present
+(opening disclosure before persona use; closing disclosure in the delivery
+summary); the Most Likely row carries the threshold-fit disclaimer; no
+identifying detail in any output. Outputs are in the project record under
+`self-test-run-3/` (CSV, both analysis JSONs, transcript).

@@ -1,11 +1,17 @@
 {
-  "generated": "2026-11-19",
+  "generated": "2026-11-30",
   "datasets": {
     "dataset_bsmd_programs.json": {
       "version": "2026-11-19",
       "last_built": "2026-11-19",
-      "programs": 78,
-      "sha256": "e554053d3f043124a8b7643f6bb99c00b184feef6f768c62a9440b9474ff2b16"
+      "programs": 39,
+      "sha256": "616e428c41b41645ee36f8ca8282d1000c92ef05de9e5bb93666f4ef2ed79ad5"
+    },
+    "dataset_bsmd_programs_part2.json": {
+      "version": "2026-11-19",
+      "last_built": "2026-11-19",
+      "programs": 39,
+      "sha256": "d86affc7ed14be6ed0438b829cc3d5001d41ed24c358d1f86e707bbd4fadc204"
     },
     "dataset_premed_pathways.json": {
       "version": "2026-11-19",
