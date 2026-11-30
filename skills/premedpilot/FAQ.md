@@ -31,9 +31,9 @@ Yes. Once a profile exists, you can ask how a score change affects a named progr
 ## Classifications
 
 **What are the five classifications?**
-Guaranteed, High Probability, Somewhat Probable, Low Probability, and No Chance At All, in that order. Each is reasoned from the specific program's published profile against the specific student's profile. None is assigned generically.
+Most Likely (estimated chance above 90%), High Probability (above 80%), Somewhat Probable (50% to 80%), Low Probability (10% to 50%), and No Chance At All (under 10%, or barred by a hard rule such as an eligibility or residency restriction), in that order. Each is reasoned from the specific program's published profile against the specific student's profile. None is assigned generically.
 
-**Does Guaranteed mean I will definitely be admitted?**
+**Does Most Likely mean I will definitely be admitted?**
 No. It means the profile meets or exceeds every known published threshold with a wide margin. It is used sparingly, because true guarantees are rare in selective admissions, and no classification in this skill is a promise of admission.
 
 **Why did a program come out as No Chance At All?**
@@ -71,7 +71,10 @@ It is treated as conversation-specific context, used only for the advising in th
 Yes, and it is built to be honest about that. Figures can go stale between refreshes, some published figures are a university's own claims rather than audited numbers, and a classification is a calibrated judgment from published data, not a reading of an admissions committee. Use it to build and prioritise a list, then confirm the decisive details with each program.
 
 **Does it replace a school counselor or an admissions consultant?**
-No. It gives a family a sourced, structured starting list and a realistic read on competitiveness. School counselors know the student's school context, and programs themselves are the final authority on their own requirements.
+No. PremedPilot is a copilot for initial direction, not a counselor and not a replacement for one. It gives a family a sourced, structured starting list and a realistic read on competitiveness, so the first conversation with a counselor is a better one. Its output is AI-generated, no classification is a promise of admission, and the list should be reviewed with a parent or guardian (for a student under 18), the student's school counselor, or another qualified advisor before any application decision. School counselors know the student's school context, and programs themselves are the final authority on their own requirements.
+
+**What should I not share with it?**
+Only the profile fields it asks for. It never needs a name, address, date of birth, or any document or ID number, and immigration status is needed only as a category (for example citizen, green card, H4, F1) because some programs restrict eligibility — never as a document or number. Anything beyond that is not recorded in its outputs.
 
 ## Keeping current
 

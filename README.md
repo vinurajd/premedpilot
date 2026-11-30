@@ -4,7 +4,9 @@
 
 An AI-powered **BS/MD & pre-med pathway advisor** for high school students navigating the path to medical school, packaged as a portable agent skill.
 
-A three-role advising system (Compass → Scholar + Pathfinder) builds a student persona, matches it against bundled datasets of BS/MD combined programs and strong undergraduate pre-med pathways, classifies every recommendation on a calibrated five-level scale (Guaranteed / High Probability / Somewhat Probable / Low Probability / No Chance At All) with commentary on what would move it up one level, and delivers one collated CSV with a counselor's summary.
+PremedPilot is a copilot for initial direction, not a school counselor or admissions consultant and not a replacement for one. It gives a family a sourced, structured starting list and a realistic read on competitiveness, to be reviewed with a parent or guardian, the student's school counselor, or another qualified advisor before any application decision. No classification is a promise of admission, and each program's own published requirements are the final authority.
+
+A three-role advising system (Compass → Scholar + Pathfinder) builds a student persona, matches it against bundled datasets of BS/MD combined programs and strong undergraduate pre-med pathways, classifies every recommendation on a calibrated five-level scale (Most Likely / High Probability / Somewhat Probable / Low Probability / No Chance At All) with commentary on what would move it up one level, and delivers one collated CSV with a counselor's summary.
 
 The skill is a single `SKILL.md` folder, the open Agent Skills standard, so the same package installs in Claude Code, Gemini CLI, Muse, and other compatible hosts. The skill began as an opencode three-agent build; its full three-agent instructions are preserved in `skills/premedpilot/references/agent-instructions.md`.
 
@@ -82,6 +84,10 @@ The two datasets are maintained in this repository, and installed copies of the 
 - **Tuition and residency**: Texas Higher Education Coordinating Board (SB 1528), individual university bursar pages.
 
 The bundled datasets are a snapshot from one admissions cycle. Figures change yearly; the skill verifies a stale or missing figure against the program's official page before relying on it, labels estimates as estimates, and never fabricates a number.
+
+## Testing
+
+The 1.1.0 self-tests — static package verification and two full functional consultation runs on a synthetic persona, covering the copilot disclosures, the classification scale, and data minimisation — are documented in [SELF-TEST-REPORT.md](SELF-TEST-REPORT.md).
 
 ## License
 

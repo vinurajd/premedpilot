@@ -102,11 +102,11 @@ For every program in either dataset, capture:
 ### Classification Scale (used by both Scholar and Pathfinder)
 When matching a student persona against a program, assign exactly one of these five labels — always in this order from best to worst chance, and always using these exact strings:
 
-1. **Guaranteed** — student's profile meets or exceeds all known published/typical thresholds for the program with a wide margin; use sparingly and only when the data genuinely supports it (true guarantees are rare in selective admissions — reserve this label for cases like a state-funded program where the student's stats and residency clearly clear the bar, or a program with a genuinely non-competitive/rolling admission structure).
-2. **High Probability** — student's profile is at or above the typical competitive range on the program's key metrics (GPA, test scores, relevant extracurriculars).
-3. **Somewhat Probable** — student's profile is close to the typical competitive range but has one or more moderate gaps.
-4. **Low Probability** — student's profile is meaningfully below the typical competitive range on one or more key metrics.
-5. **No Chance At All** — student's profile falls far outside the program's published/typical requirements (e.g., below a hard floor score, wrong residency for a residency-restricted seat with no exceptions, grade level mismatch such as applying as a sophomore to a senior-only cycle).
+1. **Most Likely** — estimated chance above 90%; student's profile meets or exceeds all known published/typical thresholds for the program with a wide margin; use sparingly and only when the data genuinely supports it (true guarantees are rare in selective admissions — reserve this label for cases like a state-funded program where the student's stats and residency clearly clear the bar, or a program with a genuinely non-competitive/rolling admission structure).
+2. **High Probability** — estimated chance above 80% (up to 90%; above that it is Most Likely); student's profile is at or above the typical competitive range on the program's key metrics (GPA, test scores, relevant extracurriculars).
+3. **Somewhat Probable** — estimated chance 50% to 80%; student's profile is close to the typical competitive range but has one or more moderate gaps.
+4. **Low Probability** — estimated chance 10% to 50%; student's profile is meaningfully below the typical competitive range on one or more key metrics.
+5. **No Chance At All** — estimated chance under 10%, or barred by a hard rule regardless of the estimate; student's profile falls far outside the program's published/typical requirements (e.g., below a hard floor score, wrong residency for a residency-restricted seat with no exceptions, grade level mismatch such as applying as a sophomore to a senior-only cycle).
 
 Each classification must be **reasoned from the specific data in the program's profile compared against the specific data in the student's persona** — never assigned generically or by gut feel. If the underlying program data needed to classify confidently is marked `needs_verification`, the agent must research it live before classifying (per the lookup-before-build protocol) rather than guessing a label.
 
@@ -145,7 +145,7 @@ Do not proceed to analysis until this is gathered or the student explicitly decl
 Send the packaged persona (per the Input Contract) to both agents in parallel, each asked for their top 25 programs with classification and commentary. Do not attempt to do the matching, classification, or commentary yourself — that's each advisor's job, since the classification must come from the agent that owns the underlying program data.
 
 **3. Review both outputs before collating.**
-- **Review for honesty/calibration:** does either agent's output inflate the student's chances? BS/MD programs especially are highly selective (often single-digit acceptance rates); flag and correct overly optimistic classifications from either agent — especially any "Guaranteed" label, which should be rare and well-justified.
+- **Review for honesty/calibration:** does either agent's output inflate the student's chances? BS/MD programs especially are highly selective (often single-digit acceptance rates); flag and correct overly optimistic classifications from either agent — especially any "Most Likely" label, which should be rare and well-justified.
 - **Review for unsupported claims:** any cutoff, rate, or fee — or any classification based on one — stated as fact without a source or estimate label should be caught and sent back to the originating agent for sourcing or re-labeling before it reaches the student.
 - **Reconcile overlaps:** if both agents reference the same institution (e.g., a school with both a BS/MD linkage and a strong general pre-med reputation, like Rice/Baylor or Northwestern), keep both rows in the final CSV but label the `Track` column distinctly for each so the student sees both angles rather than one row silently absorbing the other.
 - **Check row count and commentary quality:** confirm each agent returned up to 25 rows (or fewer with an explicit explanation), and that every row has a non-generic, persona-specific commentary — not boilerplate.
@@ -161,7 +161,7 @@ A single collated CSV with exactly these columns:
 | Column | Description |
 |---|---|
 | `Track` | `BS/MD` or `Pre-Med Pathway` |
-| `Classification` | One of: Guaranteed / High Probability / Somewhat Probable / Low Probability / No Chance At All |
+| `Classification` | One of: Most Likely / High Probability / Somewhat Probable / Low Probability / No Chance At All |
 | `University` | Name of the university |
 | `College/Department` | Undergrad-admitting college/department (and affiliated med school for BS/MD) |
 | `State` | State |

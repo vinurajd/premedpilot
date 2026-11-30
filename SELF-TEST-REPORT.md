@@ -1,0 +1,101 @@
+# PremedPilot — Self-Test Report
+
+Version under test: **1.1.0** (copilot framing, AI / human-review disclosure,
+data minimisation, “Most Likely” top label, banded classification scale)
+Tests run: **November 30, 2026**, by the maintainer's agent, before the
+1.1.0 submission to the Anthropic directory. All tests used the packaged
+skill exactly as shipped in this repository.
+
+## 1. Static verification suite — 16/16 passed
+
+Scripted checks against the package:
+
+- `plugin.json` and both `marketplace.json` files parse as valid JSON;
+  plugin version is 1.1.0; `privacyPolicyUrl` is present.
+- The skill folder is **scriptless**: no code files (`.py`, `.js`, `.sh`,
+  `.ts`, `.rb`, `.pl`) anywhere under `skills/premedpilot/` — the update,
+  CSV, and refresh procedures are agent-executed steps in SKILL.md.
+- Both bundled datasets validate: BS/MD dataset parses with 78 programs,
+  pre-med pathways with 25; every program carries a `university` and a
+  `program_status` (`live` / `discontinued` / `paused`); every sourced
+  field carries a `status` of `verified` or `needs_verification`.
+- The SHA-256 of each dataset file matches the hash published in
+  `references/knowledge-manifest.json`.
+- SKILL.md contains, verbatim-checked: the “Role and limits — a copilot,
+  not a counselor” section; the start-of-consultation disclosure; the
+  delivery disclosure; the human-review step; the parent/guardian
+  invitation for under-18 students; the category-only immigration-status
+  rule; the data-minimisation rule (no names, addresses, dates of birth,
+  or document/ID numbers); the threshold-fit-only definition of the top
+  label; and the never-bend rule against presenting the skill as a
+  counselor or replacement.
+
+## 2. Functional run 1 — full consultation, synthetic persona
+
+A complete consultation was run end-to-end through the skill
+(Compass → Scholar → Pathfinder → Compass review → collated CSV):
+
+- **Persona (synthetic, no real student):** high-school junior, Frisco
+  ISD, Texas; GPA 3.85 UW / 4.4 W; top-10% rank; SAT 1420; hospital
+  volunteering and pre-med club, no research; immigration status H4;
+  Texas preferred, cost-sensitive.
+- **Opening disclosure — passed.** Before the persona was used, the run
+  stated that the output is AI-generated initial direction from a
+  copilot, not professional counseling and not a promise of admission,
+  and that it should be reviewed with a parent or guardian, the school
+  counselor, or another qualified advisor, with each program's own
+  requirements as the final authority.
+- **Output — passed.** `medical_college_recommendations.csv` with 50 rows
+  (25 BS/MD + 25 pre-med pathways), 16 columns in the specified order,
+  rows sorted by the classification order with tracks interleaved.
+- **Delivery disclosure — passed.** The summary closed with the same
+  copilot disclosure in plain words, naming the counselor/guardian
+  review as the next step.
+- **Identifying detail — passed.** The CSV and both analysis files were
+  scanned: no student name, address, date of birth, or document/ID
+  number appears in any output. The persona appears only as the
+  non-identifying profile fields the skill asks for.
+
+## 3. Functional run 2 — after the “Most Likely” rename
+
+The top classification label was renamed from “Guaranteed” to
+“Most Likely”. Run 1 was repeated with the identical persona:
+
+- **Label check — passed.** Zero uses of “Guaranteed” as a classification
+  label in the CSV, the analysis files, or the transcript. The word
+  survives only inside program proper names in the datasets (for example
+  UIC's Guaranteed Professional Program Admissions), which are the
+  programs' own names.
+- **Distribution — unchanged, as expected:** Most Likely 1,
+  High Probability 5, Somewhat Probable 16, Low Probability 21,
+  No Chance At All 7 (BS/MD alone: 0 / 0 / 11 / 7 / 7 — no BS/MD row was
+  inflated above Somewhat Probable in Compass review).
+- **Top-label disclaimer — passed.** The single Most Likely row
+  (UT Dallas, pre-med pathway, grounded in Texas top-10% automatic
+  admission) opens its commentary: “This label describes threshold fit
+  only — it is never a guarantee or promise of admission,” and names what
+  must be maintained and reconfirmed. Its figures were spot-verified
+  against the dataset (65.1% general acceptance, 82% medical-applicant
+  rate, $14,654 in-state).
+- **Disclosures and identifying detail — passed**, as in run 1.
+
+## 4. Banded-scale consistency check — 9/9 passed
+
+After the classification bands were defined (Most Likely above 90%;
+High Probability above 80% up to 90%; Somewhat Probable 50% to 80%;
+Low Probability 10% to 50%; No Chance At All under 10% or barred by a
+hard rule), scripted checks confirmed: all five banded definitions are
+present in SKILL.md; the same bands appear in FAQ.md and in
+`references/agent-instructions.md`; no “Guaranteed” label remains in any
+of the three files; and SKILL.md's delivery step requires a
+classification's band to be given in parentheses on first use in the
+summary.
+
+## What these tests do and do not cover
+
+They verify that the skill as shipped behaves the way its instructions
+say: disclosures fire, the classification scale is applied as defined,
+outputs are correctly formed, and no identifying detail is recorded.
+They do not validate admissions outcomes, and the bundled datasets are a
+snapshot from one admissions cycle (see `last_built` in each dataset) —
+figures must be verified with each program, as the skill itself directs.

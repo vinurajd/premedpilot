@@ -7,7 +7,7 @@
     {
       "name": "premedpilot",
       "source": "./",
-      "description": "BS/MD and pre-med pathway advisor for high school students: persona-based matching against bundled program datasets, calibrated five-level classifications, and a collated recommendations CSV."
+      "description": "BS/MD and pre-med pathway copilot for high school students \u2014 initial direction, not a replacement for a school counselor: persona-based matching against bundled program datasets, calibrated five-level classifications, and a collated recommendations CSV."
     }
   ]
 }

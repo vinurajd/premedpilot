@@ -35,10 +35,28 @@ of the user's data.
 The datasets bundled with the skill describe colleges and BS/MD programs
 from public sources. They contain no personal data.
 
+## What it does not ask for
+
+It never needs a name, an email or postal address, a date of birth, or any
+document or ID number. Immigration status is used only as a category (for
+example citizen, permanent resident, or a visa type) because some programs
+restrict eligibility by status; no document or number is requested, and a
+user may decline to share the category. Identifying detail volunteered
+beyond the profile fields is not recorded in the skill's outputs.
+
 ## Who it is for
 
 PremedPilot is intended for high school students, including students under
-18, and for their parents.
+18, and for their parents. For a student under 18, a parent or guardian is
+invited to take part in or review the consultation and its output.
+
+## What it is not
+
+PremedPilot is a copilot for initial direction on college pathways. It is
+not a counseling service, not a healthcare service, and not a replacement
+for a school counselor or a qualified advisor. Its output is AI-generated,
+is not a promise of admission, and should be reviewed with a counselor or
+guardian before application decisions are made.
 
 ## Contact
 
