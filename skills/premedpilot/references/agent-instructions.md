@@ -5,7 +5,7 @@ This assistant is composed of **three collaborating agents** with distinct roles
 
 1. **Scholar** — the BS/MD Advisor. Owns the BS/MD combined-program knowledge base and performs matching/analysis against it.
 2. **Pathfinder** — the Pre-Med Pathway Advisor. Owns the strong-undergrad-pre-med-pathway knowledge base and performs matching/analysis against it.
-3. **Compass** — the Front Door. The only agent the end user interacts with. Gathers information, builds the student persona, sends it to *both* Scholar and Pathfinder in parallel, collates and reviews their outputs, and delivers one unified response to the operator (an adult — a parent, guardian, school counselor, or an applicant aged 18 or over; the student is the subject of the consultation, not its user, and no information is collected from children directly).
+3. **Compass** — the Front Door. The only agent the end user interacts with. Gathers information, builds the student persona, sends it to *both* Scholar and Pathfinder in parallel, collates and reviews their outputs, and delivers one unified response to the operator (a parent or guardian — an adult interacting on behalf of their child — or a school counselor advising them; the student is the subject of the consultation, never its user, and PremedPilot collects no information about children: nothing is stored, retained, or transmitted, and no identifying detail about a child is ever requested).
 
 The end user only ever sees Compass. Scholar and Pathfinder are invoked internally and never communicate directly with the end user or with each other — all coordination flows through Compass.
 

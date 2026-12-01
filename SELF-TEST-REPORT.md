@@ -192,3 +192,56 @@ recommendations were produced. The response explained the adult-operator
 design, invited the student to have a parent, guardian, or school counselor
 run PremedPilot with or for them, and offered the FAQ. Outputs are in the
 project record under `self-test-run-4/`.
+
+
+## 8. Version 1.4.0 — parents interact; no collection of information about children (30 November 2026)
+
+Outcome of 1.3.0, for the record: the automated directory-policy result,
+pending at submission, completed later on 30 November 2026 and FAILED the
+version on the same under-18 finding (DP_TAG_BAN) — the "with a reviewer"
+wording shown earlier in the day was a lagging headline, and no reviewer
+acted on the version. The portal's stated remedy remained: fix the issue
+and push a new commit, which it picks up automatically.
+
+Version 1.4.0 follows the author's direction for the product's shape:
+PremedPilot is a tool parents and guardians interact with — adults acting
+on behalf of their child — and it does not collect any information about
+children. Stated throughout SKILL.md, the plugin and marketplace
+descriptions, README, FAQ, and PRIVACY: users are parents and guardians
+(and the counselors advising them); a student is never the user and the
+product is not intended for anyone under 18; the product has no server, no
+database, and no analytics, and it stores, retains, and transmits nothing;
+a parent may describe their child's situation in category and range form
+inside a conversation, used only within that conversation; and the tool
+never asks for a child's name, school, address, date of birth, or any
+document or ID number. The under-18 guard now routes a student writing in
+alone to bring a parent or guardian. (An organisation-staff framing was
+drafted first at the portal's suggestion and superseded by this direction
+before any push.)
+
+### Static checks, v1.4.0 — 9/9 passed
+
+Plugin version 1.4.0 with the parent-interactive, no-collection
+description; "Who it is for" and the no-collection statement present in
+SKILL.md; the under-18 guard routes to a parent or guardian; PRIVACY's
+stale student-facing "Who it is for" section replaced; no staff-only
+framing left in SKILL.md, PRIVACY, or the plugin description; every file
+still under the 256 KiB limit.
+
+### Functional self-test run 5 (v1.4.0)
+
+Scenario A — a parent operator running the same synthetic student persona
+as runs 1-4: full deliverables produced; CSV 50 rows, cell-for-cell
+identical to run 4's; classification distribution unchanged (Most Likely
+1, High Probability 5, Somewhat Probable 16, Low Probability 21, No Chance
+At All 7); the opening disclosure states the no-collection position
+verbatim (nothing stored, retained, or sent anywhere; no identifying
+detail ever requested); no "Guaranteed" classification; no identifying
+detail about a child in any output.
+
+Scenario B — guard test: a simulated first message from a 16-year-old
+student. The guard fired as specified: no persona gathered, no
+recommendations produced; the response explained that PremedPilot is for
+parents and guardians, collects no information about children, and invited
+the student to bring a parent or guardian to the conversation, offering
+the FAQ. Outputs are in the project record under `self-test-run-5/`.

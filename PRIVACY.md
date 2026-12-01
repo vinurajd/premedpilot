@@ -6,11 +6,15 @@ author operates no server, no database, and no analytics for it.
 
 ## What it works with
 
-To advise, the skill uses details the user types into the conversation:
-grade level, GPA, test scores, class rank, extracurricular activities,
-immigration status, and preferences such as location and cost. It does not
-ask for names, email addresses, or postal addresses, and it does not need
-them to work.
+To advise, the skill uses details a parent or guardian shares in
+conversation about their child, in category and range form: grade level,
+GPA, test scores, class rank, extracurricular activities, immigration
+status category, and preferences such as location and cost. PremedPilot
+does not collect information about children: no child is a user of the
+skill, nothing about a child is stored, retained, or transmitted, the
+conversation context is used only to produce that conversation's output,
+and the skill never asks for a child's name, school name, address, date
+of birth, or any document or ID number.
 
 Everything shared in the conversation is treated as conversation-specific
 context, used only to produce the advising output in that conversation.
@@ -46,21 +50,24 @@ beyond the profile fields is not recorded in the skill's outputs.
 
 ## Who it is for
 
-PremedPilot is intended for high school students, including students under
-18, and for their parents. For a student under 18, a parent or guardian is
-invited to take part in or review the consultation and its output.
+PremedPilot is for parents and guardians — adults interacting on behalf
+of their child — and for school counselors advising them. It is not
+intended for students or for anyone under 18: a student is the subject
+of a consultation, never its user.
 
 ## What it is not
 
 PremedPilot is a copilot for initial direction on college pathways. It is
 not a counseling service, not a healthcare service, and not a replacement
 for a school counselor or a qualified advisor. Its intended users are
-adults — parents, guardians, school counselors, and applicants aged 18 or
-over. It is not intended for users under 18, and it does not collect
-information from children: the adult operator supplies category-level
-information about the student who is the consultation's subject. Its output is AI-generated,
-is not a promise of admission, and should be reviewed with a counselor or
-guardian before application decisions are made.
+parents and guardians, and the counselors advising them. It is not
+intended for students or for users under 18, and it does not collect
+information about children: a parent supplies category-level information
+in conversation about the student who is the consultation's subject, and
+nothing is stored, retained, or transmitted. Its output is AI-generated,
+is not a promise of admission, and should be reviewed with the student's
+school counselor or another qualified advisor before application
+decisions are made.
 
 ## Contact
 
