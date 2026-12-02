@@ -2,9 +2,9 @@
 
 [Download the latest skill zip](https://github.com/vinurajd/premedpilot/releases/latest) · MIT licensed · free
 
-An AI-powered **BS/MD & pre-med pathway advisor** for parents and guardians — adults interacting on behalf of their child — packaged as a portable agent skill. The student is the subject of each consultation, never its user, and PremedPilot collects no information about children: it has no server, database, or analytics, stores and transmits nothing, and never asks for a child's name, school, address, date of birth, or any document or ID number. Parents describe their child's situation in category form in conversation, and that context is used only within that conversation. Not intended for users under 18.
+An AI-powered **BS/MD & pre-med pathway advisor** for the staff of an organisation — school counseling departments, school districts, college-counseling practices, and nonprofit college-access organisations — packaged as a portable agent skill. Staff use it in their professional capacity on the organisation's own advisee caseload records, describing a case from those records in category form in conversation; that context is used only within that conversation. The student is the subject of each consultation, never its user, and neither are parents or guardians — PremedPilot has no individual users of any kind. It collects no data from children and nothing at all: it has no server, database, or analytics, stores and transmits nothing, and never asks for a student's name, school, address, date of birth, or any document or ID number.
 
-PremedPilot is a copilot for initial direction, not a school counselor or admissions consultant and not a replacement for one. It gives a family a sourced, structured starting list and a realistic read on competitiveness, to be reviewed with the student's school counselor or another qualified advisor before any application decision. No classification is a promise of admission, and each program's own published requirements are the final authority.
+PremedPilot is a copilot for initial direction, not a school counselor or admissions consultant and not a replacement for one. It gives a staff professional a sourced, structured starting list and a realistic read on competitiveness, to be reviewed within the organisation's advising process before any application decision. No classification is a promise of admission, and each program's own published requirements are the final authority.
 
 A three-role advising system (Compass → Scholar + Pathfinder) builds a student persona, matches it against bundled datasets of BS/MD combined programs and strong undergraduate pre-med pathways, classifies every recommendation on a calibrated five-level scale (Most Likely / High Probability / Somewhat Probable / Low Probability / No Chance At All) with commentary on what would move it up one level, and delivers one collated CSV with a counselor's summary.
 
@@ -47,11 +47,11 @@ Start with a full consultation:
 
 Then ask direct questions once the persona is built:
 
-> I'm a junior in Ohio with a 3.9 UW GPA, a 1460 SAT, and two years of hospital volunteering. What are my best BS/MD options?
+> I'm a counselor with a junior advisee in Ohio — 3.9 UW GPA, a 1460 SAT, and two years of hospital volunteering. What are their best BS/MD options?
 
-> My SAT is 1520. How does that change my chances at Brown PLME and Case Western PPSP?
+> Their SAT is 1520. How does that change their chances at Brown PLME and Case Western PPSP?
 
-> Compare my fit at UT Austin vs Texas A&M for pre-med
+> Compare this advisee's fit at UT Austin vs Texas A&M for pre-med
 
 Questions about how it works, what the classifications mean, or how current the data is? See the [FAQ](skills/premedpilot/FAQ.md), which also ships inside the skill folder itself.
 
@@ -76,7 +76,7 @@ Questions about how it works, what the classifications mean, or how current the 
 
 ## Knowledge updates
 
-The two datasets are maintained in this repository, and installed copies of the skill pull updates from here. Each refresh is also published as a GitHub Release carrying a downloadable skill zip; those release downloads are the counted install channel, so please take the zip from Releases rather than cloning when you only want the skill. At most once a week, the skill checks `references/knowledge-manifest.json` here, verifies each changed dataset against its published SHA-256 hash and the schema, and swaps it in, keeping the previous file as a backup. The skill ships no code: the agent performs the check from the procedure written in the SKILL.md, and a host that cannot fetch or write files simply works from the bundled data. Offline, the bundled data is used and its date is stated to the student. Maintainers refresh the data once per admissions cycle under the protocol in the SKILL.md, and regenerate the manifest after every change.
+The two datasets are maintained in this repository, and installed copies of the skill pull updates from here. Each refresh is also published as a GitHub Release carrying a downloadable skill zip; those release downloads are the counted install channel, so please take the zip from Releases rather than cloning when you only want the skill. At most once a week, the skill checks `references/knowledge-manifest.json` here, verifies each changed dataset against its published SHA-256 hash and the schema, and swaps it in, keeping the previous file as a backup. The skill ships no code: the agent performs the check from the procedure written in the SKILL.md, and a host that cannot fetch or write files simply works from the bundled data. Offline, the bundled data is used and its date is stated to the operator. Maintainers refresh the data once per admissions cycle under the protocol in the SKILL.md, and regenerate the manifest after every change.
 
 ## Data
 

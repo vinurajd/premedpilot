@@ -7,7 +7,7 @@
     {
       "name": "premedpilot",
       "source": "./",
-      "description": "PremedPilot \u2014 a BS/MD and pre-med pathway advising copilot for parents and guardians, adults interacting on behalf of their child (not intended for users under 18; a student is never the user). It collects no information about children \u2014 no server, nothing stored, retained, or transmitted, no identifying detail about a child ever requested. The parent supplies a category-level persona in conversation, matched against bundled program datasets, with calibrated five-level classifications and a collated recommendations CSV to review with a counselor."
+      "description": "PremedPilot \u2014 a BS/MD and pre-med pathway advising copilot for the staff of an organisation (school counseling departments, school districts, college-counseling practices, and nonprofit college-access organisations), working in their professional capacity on the organisation's own advisee caseload records. It has no individual users \u2014 students, parents, and guardians are never users \u2014 and it collects no data from children and nothing at all: no server, nothing stored, retained, or transmitted, no identifying detail about a student ever requested. The staff member describes a case from those records as a category-level persona in conversation, matched against bundled program datasets, with calibrated five-level classifications and a collated recommendations CSV for the organisation's advising process."
     }
   ]
 }

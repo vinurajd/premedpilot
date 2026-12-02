@@ -1,8 +1,8 @@
 {
   "name": "premedpilot",
   "displayName": "PremedPilot",
-  "version": "1.4.0",
-  "description": "BS/MD and pre-med pathway copilot for parents and guardians \u2014 adults interacting on behalf of their child (not intended for users under 18; a student is never the user). Collects no information about children: no server, nothing stored, retained, or transmitted, and no identifying detail about a child is ever requested. Persona-based matching against bundled program datasets, calibrated five-level classifications, and a collated recommendations CSV to review with a counselor.",
+  "version": "1.5.0",
+  "description": "BS/MD and pre-med pathway copilot for the staff of an organisation \u2014 school counseling departments, school districts, college-counseling practices, and nonprofit college-access organisations \u2014 working in their professional capacity on the organisation's own advisee caseload records. No individual users: students, parents, and guardians are never users. Collects no data from children and nothing at all: no server, nothing stored, retained, or transmitted, and no identifying detail about a student is ever requested. Persona-based matching against bundled program datasets, calibrated five-level classifications, and a collated recommendations CSV for the organisation's advising process.",
   "author": {
     "name": "Vinuraj Devaraj"
   },

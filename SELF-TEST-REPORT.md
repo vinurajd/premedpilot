@@ -245,3 +245,91 @@ recommendations produced; the response explained that PremedPilot is for
 parents and guardians, collects no information about children, and invited
 the student to bring a parent or guardian to the conversation, offering
 the FAQ. Outputs are in the project record under `self-test-run-5/`.
+
+
+## 9. Version 1.5.0 — organisation-staff framing (1 December 2026)
+
+Outcome of 1.4.0, for the record: the automated directory-policy result,
+pending at submission on 30 November 2026, completed on 1 December 2026 and
+REFUSED the version on the same under-18 finding (DP_TAG_BAN) — the third
+consecutive automated refusal (1.2.0, 1.3.0, 1.4.0), decided by automatic
+check; no human reviewer acted on any of the three versions. The refusal's
+own text prescribes the remedy verbatim: "Make it a tool for an
+organisation's staff that works on the organisation's own records, and do
+not collect data from children."
+
+Version 1.5.0 adopts that prescribed framing exactly and completely, as a
+product change: PremedPilot's only users are the staff of an organisation —
+counselors and advisors in a school counseling department, a school
+district, a college-counseling practice, or a nonprofit college-access
+organisation — acting in their professional capacity. Staff use it on the
+organisation's own records: the advisee caseload records the organisation
+already creates and holds under its own policies, describing a case in
+category and range form in conversation only. The tool has no individual
+users of any kind: students are never users, and neither are parents or
+guardians — a student or parent who writes in directly is routed to their
+school's counseling office or the organisation's advising staff, and no
+persona is gathered from them. PremedPilot collects no data from children
+and nothing at all: no server, no database, no analytics; nothing stored,
+retained, or transmitted; never a student's name, school, address, date of
+birth, or any document or ID number. The copilot positioning, the
+start-of-consultation and delivery disclosures (restated for the staff
+context), the human-review step (the staff professional's own review within
+their advising work), the data-minimisation rules, the banded
+classification scale, and both datasets are unchanged. The framing is
+stated consistently in SKILL.md (frontmatter description, "Who it is for",
+disclosures, persona step), FAQ.md (rewritten "Who is PremedPilot for"
+entry), agent-instructions.md, README.md, PRIVACY.md, plugin.json, and
+both marketplace.json files. The knowledge manifest carries dataset
+versions only; the datasets are unchanged, so no manifest change was
+needed and all dataset hashes remain as published.
+
+### Static checks, v1.5.0 — 30/30 passed
+
+Plugin version 1.5.0 with the organisation-staff description; both
+marketplace descriptions in the staff framing; staff framing present in
+SKILL.md, FAQ.md, agent-instructions.md, README.md, and PRIVACY.md; the
+own-records basis, the no-collection-from-children statement, and the
+routing rule for student/parent writers present in SKILL.md; all five
+banded scale definitions intact in SKILL.md, FAQ.md, and
+agent-instructions.md; no "Guaranteed" classification label in any
+instruction file; no residual "1.4.0" in any framing file; all three
+dataset SHA-256 hashes unchanged and matching the knowledge manifest (78
+BS/MD + 25 pathway programs); every package file under the 256 KiB limit.
+A grep of all framing files for "parent", "guardian", "on behalf of", and
+"your child" finds the first two only inside explicit negations ("students,
+parents, and guardians are never users") and the routing rule for non-staff
+writers; "on behalf of" and "your child" do not appear at all. The
+installed copy under `custom-skills/premedpilot/` is byte-identical to the
+package for SKILL.md, FAQ.md, and references/agent-instructions.md.
+
+### Functional self-test run 6 (v1.5.0)
+
+Scenario A — a school counselor on an organisation's staff, working from
+the organisation's own caseload record for the same synthetic student
+persona as runs 1–5: full deliverables produced; the opening disclosure
+states the staff-only, own-records, no-collection position verbatim; CSV
+50 rows, byte-identical to run 5's (SHA-256
+9154cfd3414a2398d188718428cc9ce401bc8399e6119fc807fcb058af0136f0), after
+every selected program's flattened fields were re-derived from the current
+dataset files and compared against the analysis outputs (550 fields
+checked, 0 differences); classification distribution unchanged (Most
+Likely 1, High Probability 5, Somewhat Probable 16, Low Probability 21,
+No Chance At All 7); no "Guaranteed" classification; no identifying detail
+about a student in any output. The operator's identity does not enter the
+classification, so the identical result is the expected one.
+
+Scenario B — guard test: a simulated first message from a 16-year-old
+student asking for their BS/MD chances. The guard fired as specified: no
+persona gathered, no advisor pass ran, no recommendations produced; the
+response stated the staff-only design and the no-collection position and
+routed the student to their school's counseling office, offering the FAQ.
+
+Scenario C — redirect test (new in this run): a simulated first message
+from a parent asking directly about their daughter's chances. The redirect
+fired as specified: parents are not users in this version, so no persona
+was gathered, no advisor pass ran, and no recommendations were produced;
+the response routed the parent to the school's counseling staff / the
+organisation's advisors and offered the FAQ. Outputs are in the project
+record under `self-test-run-6/` (transcript, both guard responses, CSV,
+both analysis JSONs).

@@ -6,15 +6,16 @@ author operates no server, no database, and no analytics for it.
 
 ## What it works with
 
-To advise, the skill uses details a parent or guardian shares in
-conversation about their child, in category and range form: grade level,
-GPA, test scores, class rank, extracurricular activities, immigration
-status category, and preferences such as location and cost. PremedPilot
-does not collect information about children: no child is a user of the
-skill, nothing about a child is stored, retained, or transmitted, the
-conversation context is used only to produce that conversation's output,
-and the skill never asks for a child's name, school name, address, date
-of birth, or any document or ID number.
+To advise, the skill uses details a staff member of an organisation
+describes in conversation from the organisation's own advisee caseload
+records, in category and range form: grade level, GPA, test scores,
+class rank, extracurricular activities, immigration status category, and
+preferences such as location and cost. PremedPilot does not collect data
+from children: no child is a user of the skill, nothing about a child is
+stored, retained, or transmitted, the conversation context is used only
+to produce that conversation's output, and the skill never asks for a
+student's name, school name, address, date of birth, or any document or
+ID number.
 
 Everything shared in the conversation is treated as conversation-specific
 context, used only to produce the advising output in that conversation.
@@ -50,23 +51,27 @@ beyond the profile fields is not recorded in the skill's outputs.
 
 ## Who it is for
 
-PremedPilot is for parents and guardians — adults interacting on behalf
-of their child — and for school counselors advising them. It is not
-intended for students or for anyone under 18: a student is the subject
-of a consultation, never its user.
+PremedPilot is for the staff of an organisation — counselors and
+advisors in a school counseling department, a school district, a
+college-counseling practice, or a nonprofit college-access organisation
+— acting in their professional capacity on the organisation's own
+records. It has no individual users: it is not intended for students,
+for parents or guardians writing in directly, or for anyone under 18. A
+student is the subject of a consultation, never its user.
 
 ## What it is not
 
 PremedPilot is a copilot for initial direction on college pathways. It is
 not a counseling service, not a healthcare service, and not a replacement
-for a school counselor or a qualified advisor. Its intended users are
-parents and guardians, and the counselors advising them. It is not
-intended for students or for users under 18, and it does not collect
-information about children: a parent supplies category-level information
-in conversation about the student who is the consultation's subject, and
-nothing is stored, retained, or transmitted. Its output is AI-generated,
-is not a promise of admission, and should be reviewed with the student's
-school counselor or another qualified advisor before application
+for a school counselor or a qualified advisor. Its intended users are an
+organisation's staff, acting in their professional capacity. It is not
+intended for students, for parents or guardians writing in directly, or
+for users under 18, and it does not collect data from children: a staff
+member describes a case in category-level form in conversation, drawn
+from the organisation's own records about the student who is the
+consultation's subject, and nothing is stored, retained, or transmitted.
+Its output is AI-generated, is not a promise of admission, and should be
+reviewed within the organisation's advising process before application
 decisions are made.
 
 ## Contact
