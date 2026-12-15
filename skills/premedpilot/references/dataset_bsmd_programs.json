@@ -1347,8 +1347,8 @@
    }
   },
   {
-   "university": "SUNY Downstate Health Sciences University College of Medicine",
-   "college_department": "Coordinated B.A.-M.D. Program - CUNY Brooklyn College (Brooklyn College Honors Academy / Honors Program) with SUNY Downstate Health Sciences University College of Medicine (Downstate Medical Center)",
+   "university": "CUNY School of Medicine",
+   "college_department": "Coordinated B.A.-M.D. Program - CUNY Brooklyn College (Brooklyn College Honors Academy) with CUNY School of Medicine",
    "state": "New York",
    "city": "Brooklyn",
    "program_duration_years": "8",
@@ -1384,7 +1384,7 @@
     "value": "",
     "source": ""
    },
-   "notes": "FLAG (verified 2026-11-19): PAUSED \u2014 Brooklyn College\u2019s Coordinated B.A.-M.D. Program is not accepting new applicants for the 2027-28 school year (Brooklyn College Honors Academy); field values are from the last published catalog/handbook."
+   "notes": "FLAG (verified 2026-11-19): PAUSED \u2014 Brooklyn College\u2019s Coordinated B.A.-M.D. Program is not accepting new applicants for the 2027-28 school year (Brooklyn College Honors Academy); field values are from the last published catalog/handbook. Current partner verified as CUNY School of Medicine on December 15, 2026 (Brooklyn College Coordinated B.A.-M.D. page: https://www.brooklyn.edu/honors-academy/ba-md/). The older SAT, GPA, MCAT, and residency figures in this entry are historical figures from the earlier SUNY Downstate period; they are not current CUNY School of Medicine terms."
   },
   {
    "university": "University of Rochester School of Medicine and Dentistry",

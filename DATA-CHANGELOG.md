@@ -51,3 +51,7 @@
 - Distribution approach, Vinuraj's direction: every public version ships as a GitHub Release with downloadable zips, because release-asset downloads are counted exactly and permanently by GitHub, while clones and raw file pulls are not. Two assets per release: the skill folder alone (for Muse, Gemini CLI, and Codex folder installs) and the full repository tree (marketplace files included).
 - Muse install path documented in the README: the user asks their Muse to install PremedPilot from the latest release; the agent downloads the skill zip and places the folder in custom skills. Dataset updates then flow through the existing pull hook.
 - First release: v2026.11.19 on vinurajd/premedpilot. The same approach applies to the Semantic Layer Contract Checker skill at its launch.
+
+## 2026-12-15 — Brooklyn College partner correction
+
+- Brooklyn College Coordinated B.A.-M.D. partner corrected from SUNY Downstate Health Sciences University College of Medicine to CUNY School of Medicine, verified on Brooklyn College's Coordinated B.A.-M.D. page. Program status remains paused, not accepting new applicants for 2027-28. Older SAT, GPA, MCAT, and residency figures in the entry are labelled historical figures from the earlier SUNY Downstate period, not current CUNY terms. Knowledge manifest regenerated.
